@@ -2,149 +2,6 @@
  "manual_queue": [],
  "seen": [
   {
-   "key": "6047ad9912262c7dee6facc52b9e325029226c30",
-   "score": null,
-   "sent": false,
-   "source": "UFC Español",
-   "title": "Shoaib Yousaf",
-   "title_key": "9c7366dc9b9da8f4edde1a97b20920a32cd0d4ad",
-   "title_norm": "shoaib yousaf",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85MkFuakVQRklObHcyb0tGOTNTdGJHSmY0a1NzaXYzYjltY1JnZWJSR3R5TzJOUHR2VkZONTdpbmdXalpDRi0zcUFGUzFIX3k0bkVaZ0xUYk9IUm1W?oc=5"
-  },
-  {
-   "key": "e97766b97f18d045e488034fd1dcc809fc002f13",
-   "score": null,
-   "sent": false,
-   "source": "UFC Español",
-   "title": "Piero Guaylupo",
-   "title_key": "f62653bd190ce0f04c7c1f3844c4dc58fdc9f216",
-   "title_norm": "piero guaylupo",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TaDhKUEtDNnZJd2FibmUyTzRmcHJEWGozbVFFNnVCT2ZmR3loWGhMcDViNzFuVkZyTGZTdERFWXRrT3R2VXRYYWp1TlVGR3dwYzhsd015YVgtSDRNcWc?oc=5"
-  },
-  {
-   "key": "ad322f15f9e8d80984ef8947a81f299d5c91357d",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "Resumen y goles del Andorra vs. Leganés, jornada 15 de LaLiga Hypermotion",
-   "title_key": "605af73fe8cdc4d86399c9321d590980c138c23e",
-   "title_norm": "resumen goles andorra vs leganes jornada 15 laliga hypermotion",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS3RhSVFMa1ZRcGU1TF9MNkhsX3piNkF3SlpiandsTlVCbTdzZGVOQVZWaGdmUmx4Y3Z4RW1oYUNadzZTNFZpUWVnUW1uTHVzUy1ud0EyLVhSeElXMzRGVDZuUkw1Y1BnSndxaTZyVlhWVkREUlZDUlIzNEQ4cTV1VkZEOThjNEtSOXhHY3RZcXF1R3dFSjlDUUhKOXJCR0N5Z3V4VDVmeFBWM1RJMkkxXzN4XzdhcEFucmlEQ3c4MmljZWUx0gHEAUFVX3lxTE1LdGFJUUxrVlFwZTVMX0w2SGxfemI2QXdKWmJqd2xOVUJtN3NkZU5BVlZoZ2ZSbHhjdnhFbWhhQ1p3NlM0VmlRZWdRbW5MdXNTLW53QTItWFJ4SVczNEZUNm5STDVjUGdKd3FpNnJWWFZWRERSVkNSUjM0RDhxNXVWRkQ5OGM0S1I5eEdjdFlxcXVHd0VKOUNRSEo5ckJHQ3lndXhUNWZ4UFYzVEkySTFfM3hfN2FwQW5yaURDdzgyaWNlZTE?oc=5"
-  },
-  {
-   "key": "b1001a170eeeb4c7660c1165aa9425bcdf4296fc",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "Retorno Topuria",
-   "title_key": "f13967f6156a1551aaa5a506ed617d54e056fc41",
-   "title_norm": "retorno topuria",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lYi1Md3ZaUlN1VmpUWWNWeVRkcnJveUk4NlozTURjTXNIODdHWHoxTlJGNU03Vm50dmdhWDU0SHNzU3hhQ3U5V01ZTG1LN05iR3ZzZEhRUnhEaUxEOHVpQUtnVVI2N1JZZWpOZFRnR2lKbnhZ0gGIAUFVX3lxTE5VempkbnFXVVh6MHlXZW5KeWlINGk4bW8zZXNPYmlKSkNfbjNGRDRnNE5Yb3N3WGxHZDFhX0hmMFZYZ01HLXgtWWU0bzRJbmxaM0FUMnZWMXF4ZVplcDQ5WDBzam5xUjNBY2lmSVlya3hjdXRkMF8yZnNSSXFwSldSd2s2OVdQLXc?oc=5"
-  },
-  {
-   "key": "ed24254402a6a89514965dfd1954aae80abddfe3",
-   "score": null,
-   "sent": false,
-   "source": "Fox Sports MMA",
-   "title": "Novig Promo Code FOXSPORTS Unlocks Deposit $10, Get $50 in Trade Credits",
-   "title_key": "d22168076af1c748cd1e69b49eeaf03fb412598c",
-   "title_norm": "novig promo code foxsports unlocks deposit 10 get 50 trade credits",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UYjJCdEx6RkdLcDVuTW52cDhhNUU1dVI4QjNHUTFPTzY2OTFEN3cyX3BibFYzajZIU2dELU1JcXdMTkpjYkhIZVZ2NklGUGczR3pHSkJ4UG8zb0JsUndoUlBnWEdRRjNScXfSAWpBVV95cUxOUkVwdndaR04tTC1RNE44ZGJHQVd4NmZ2TFhkeENmZVo2YjZTWnNELUVrejNmM0p6bkdiT2MxTVBqWUJjVFhQLTRaZzg5V1lITVlkNTlYMnk1b01PMktOZnNOQ2w3X1QyZGln?oc=5"
-  },
-  {
-   "key": "26c67fd341dc155eaa998888884ab4f14f81b99f",
-   "score": null,
-   "sent": false,
-   "source": "Yahoo Sports MMA",
-   "title": "Daniel Cormier Has Been Saying This About Jon Jones For A Decade. The Hokit Feud Just Gave Him New Evidence",
-   "title_key": "52a54a8569c13bd6808c346f6268944fd83f346e",
-   "title_norm": "daniel cormier has been saying this about jon jones decade hokit feud just gave him new evidence",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjluY0NPWUZ6dEpybTlhc1RhVENvSTFLVEJZVWo1QVY0T0dlM1FhVlJsbjFjWm00WGlkbWg5NFU4cTMxZVBmOFY2ZnpuUzFCOER1OVZlb3h3eXJDTGlFRjFMNGtDci1lbGdaSjB4YWw2UzZPZWQ3dW5xaGxldUhJcGxGMEtmeXc?oc=5"
-  },
-  {
-   "key": "74b844bb778ad5a6f78455b5fe5f5cd098d441e7",
-   "score": null,
-   "sent": false,
-   "source": "Yahoo Sports MMA",
-   "title": "Dodgers reportedly acquire infielder Royce Lewis from Twins",
-   "title_key": "fad392990b77cb8bf40f2a2f1b100fa2191f90e3",
-   "title_norm": "dodgers reportedly acquire infielder royce lewis twins",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVlRhQVZRT0JpczNnekdPMUc1UllLYUVmdEFlMTNzaTJSbEczSmZ6Z3lQQnZUdEZWcmsweEtJVC1TNEdEdHhLTWRkYkQzUFdxbUpSVjdIeEhVZWpZTThpSms0bVRHQndrWkZiakRtWTUwbU4zMmdsNE1EejFRVjNGeERkYTk3dlcyTTRpRHdWX0FTWS1KNTIxTnVLYUp1d0pXUTVhNV9rUkZ3Z3d0UUo5Rw?oc=5"
-  },
-  {
-   "key": "18749c51369930703c42b8d799d71ab970fba740",
-   "score": null,
-   "sent": false,
-   "source": "El Rocktagono",
-   "title": "¡Quiere dar show! Brian Ortega revela por qué eligió enfrentar a Dan Hooker",
-   "title_key": "18d0c9d6beaf3094da1b528e6b06a8ff6ed6d2cf",
-   "title_norm": "quiere dar show brian ortega revela eligio enfrentar dan hooker",
-   "ts": "2026-11-21T03:43:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlhFc1ZGR3lOS1NKSEZYbVBrbUo0MS1ORFVzbkhRczJJcGFOSzhSU2xuaDZzMnRCeC1IWW5YU2Jsekl4c2I0MDhlQy1lMEh6c0xseWcyNW9yRnFHZFlIUW5pRy1rWWtkX1FsRkIzdU8yS21GcUtDc21qSmJVazBjQ2ViZlVadXdYa2RXQ3Z1U1RKWU9xaEptWmxYNjVIV1E4ZmZnanpR?oc=5"
-  },
-  {
-   "key": "59f2f65ae3e30a0724dd09b4b4db4bb87b248acb",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Fighting",
-   "title": "UFC Qatar predictions",
-   "title_key": "22d03035cdb885430746dba22f46da131415a23f",
-   "title_norm": "ufc qatar predictions",
-   "ts": "2026-11-21T03:44:04+00:00",
-   "url": "https://mmafighting.com/ufc/522566/ufc-qatar-predictions"
-  },
-  {
-   "key": "88d9efcb616bdc395578a9f6c74f87b2d18abbb3",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Fighting",
-   "title": "Tallison Teixeira learned heel hooks training with Valter Walker, Shamil Gaziev ‘in trouble’ at UFC Qatar",
-   "title_key": "cf92bae356eb81ae027512e4cf92d4ce667536cc",
-   "title_norm": "tallison teixeira learned heel hooks training valter walker shamil gaziev trouble ufc qatar",
-   "ts": "2026-11-21T03:44:19+00:00",
-   "url": "https://mmafighting.com/ufc/521975/tallison-teixeira-learned-heel-hooks-training-with-valter-walker-shamil-gaziev-in-trouble-at-ufc-qatar"
-  },
-  {
-   "key": "94052e5de4be87201c82a8996fb7ce63b40d9f04",
-   "score": 7,
-   "sent": true,
-   "source": "MMA Fighting",
-   "title": "Sean O’Malley books RAF wrestling debut at RAF 16",
-   "title_key": "b28a5239e45e84faee19cc7a0f973e1e1daef29a",
-   "title_norm": "sean malley books raf wrestling debut raf 16",
-   "ts": "2026-11-21T03:44:45+00:00",
-   "url": "https://mmafighting.com/raf-wrestling/522619/sean-omalley-books-raf-wrestling-debut-at-raf-16"
-  },
-  {
-   "key": "6dbd9846490e1782b974b3190f7c91d5322d1de8",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Fighting",
-   "title": "UFC Qatar Preview Show: Is this do-or-die for Jiri Prochazka against Navajo Stirling?",
-   "title_key": "56c40c168692d10d04440d1bf1515b83908361a8",
-   "title_norm": "ufc qatar preview show this do or die jiri prochazka against navajo stirling",
-   "ts": "2026-11-21T03:44:54+00:00",
-   "url": "https://mmafighting.com/ufc/522550/ufc-qatar-preview-show-is-this-do-or-die-for-jiri-prochazka-against-navajo-stirling"
-  },
-  {
-   "key": "f13f52ee2c6ce51ba03973593aa8a43eb3c40184",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Fighting",
-   "title": "MMA fighter arrested for murdering dog, kicked out of The Fighting Nerds",
-   "title_key": "a59cefb1c8070ab2308aaeff91cde082d418dd39",
-   "title_norm": "mma fighter arrested murdering dog kicked out fighting nerds",
-   "ts": "2026-11-21T03:45:02+00:00",
-   "url": "https://mmafighting.com/ufc/522579/mma-fighter-arrested-for-murdering-dog-kicked-out-of-the-fighting-nerds"
-  },
-  {
    "key": "a042536ec8c9096934100de157424fb77315a74a",
    "score": null,
    "sent": false,
@@ -5984,15 +5841,103 @@
    "title_norm": "ufc legend loved oliveira vs holloway but got headache watching gane vs hokit",
    "ts": "2026-12-04T23:09:58+00:00",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckEyREl5elRSdGxoN0hZRjBWZVJhQU9XR0lHdng2MWNVbU1JdVpaaG9fOERkdHR6Y09oRUktYmFrMm9VaU1WUGFWcUhvVVlpd0gtck1IdzZUY0tTQWZjV3hqSmR4VE1VX3V1bEpXVGhlSERnVldWWkJwTElPSzh0bXduell1dnk4QkZUNEFqRlZQSVIyZTM3VlEwWWNzOWM5UGZJbDJNanhYTGhmelRXeGk0bk95MFJDaHFLNDRFRHcwRjAzelZkSTBTLTVNd3FlN01zcjhMdw?oc=5"
+  },
+  {
+   "key": "3a6fb23c2702f64b8f00e24950f5f2274e81b2e8",
+   "score": null,
+   "sent": false,
+   "source": "ESPN MMA",
+   "title": "Machado Garry confident he can beat Makhachev in future bouts",
+   "title_key": "bbfc02ef31d8917ef471f2664eaa1b2fc22b6d2d",
+   "title_norm": "machado garry confident can beat makhachev future bouts",
+   "ts": "2026-12-05T04:31:59+00:00",
+   "url": "https://espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
+  },
+  {
+   "key": "d5295beccbd2ea1fe7869dc9c4b1b83ff4afa9b0",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Martial arts legend Sam Greco reveals how signing to WCW landed him star role in 2002’s Scooby Doo",
+   "title_key": "3ee5e7f85acbe75adf94884413ab64281f4210ec",
+   "title_norm": "martial arts legend sam greco reveals how signing wcw landed him star role 2002 scooby doo",
+   "ts": "2026-12-05T04:31:59+00:00",
+   "url": "https://bloodyelbow.com/2026/12/04/martial-arts-legend-sam-greco-reveals-how-signing-to-wcw-landed-him-star-role-in-2002s-scooby-doo"
+  },
+  {
+   "key": "e3ddf9e2f4f77a7e6bbc8e2bdf73b852216b70e9",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Josh Hokit responds to Alex Pereira’s calls for an end to their bitter feud",
+   "title_key": "1202bafb3b808dd806070de09c4fcefbc13d2743",
+   "title_norm": "josh hokit responds alex pereira calls end their bitter feud",
+   "ts": "2026-12-05T04:31:59+00:00",
+   "url": "https://bloodyelbow.com/2026/12/04/josh-hokit-responds-to-alex-pereiras-calls-for-an-end-to-their-bitter-feud"
+  },
+  {
+   "key": "afdb30ab198f84fb2027761c0967aef55826fb09",
+   "score": 4,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Modestino Rodrigues sharing UFC Saudi Arabia card with one of the men that inspired him to fight MMA",
+   "title_key": "f675695f50d63b5ac18f047f4404ce277ba691aa",
+   "title_norm": "modestino rodrigues sharing ufc saudi arabia card one men that inspired him fight mma",
+   "ts": "2026-12-05T04:32:04+00:00",
+   "url": "https://mmafighting.com/ufc/524163/modestino-rodrigues-sharing-ufc-saudi-arabia-card-with-one-of-the-men-that-inspired-him-to-fight-mma"
+  },
+  {
+   "key": "c442959717b169fcf90e272437f5ccc8ff500e1e",
+   "score": 8,
+   "sent": true,
+   "source": "ESPN MMA",
+   "title": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
+   "title_key": "2c77fcac9f3777278df843a4c1f63c1f5c0a9564",
+   "title_norm": "adesanya face kopylov after ufc pulls magomedov bout illness",
+   "ts": "2026-12-05T04:32:10+00:00",
+   "url": "https://espn.com/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness"
+  },
+  {
+   "key": "818478411f0d424c964bddc6bdbfdc72581265fe",
+   "score": 4,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Jafel Filho says family tragedy led to ATT move: ‘Leaving Brazil helped me move forward’",
+   "title_key": "fd94974d13646a4625fd8c02a4b7dce788031bdb",
+   "title_norm": "jafel filho says family tragedy led att move leaving brazil helped me move forward",
+   "ts": "2026-12-05T04:32:13+00:00",
+   "url": "https://mmafighting.com/ufc/523160/jafel-filho-says-family-tragedy-led-to-att-move-leaving-brazil-helped-me-move-forward"
+  },
+  {
+   "key": "73e147aaf2c832cc62922c4439ba8b942932622e",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Sean Sharaf weighs possibly retiring after massive upset win over Gable Steveson",
+   "title_key": "a2d5c82e4260c4f925f0144bf796703270c59331",
+   "title_norm": "sean sharaf weighs possibly retiring after massive upset win over gable steveson",
+   "ts": "2026-12-05T04:32:19+00:00",
+   "url": "https://mmafighting.com/ufc/524421/sean-sharaf-weighs-possibly-retiring-after-massive-upset-win-over-gable-steveson"
+  },
+  {
+   "key": "a2c02bc5cceddfe93593ab027b2fefab957d638a",
+   "score": 7,
+   "sent": true,
+   "source": "MMA Fighting",
+   "title": "Jiri Prochazka shoots down Jan Blachowicz fight talk ahead of potential division change, Blachowicz responds",
+   "title_key": "cad852c8cf6f5d89ebd50c7270ce9cb300c520ad",
+   "title_norm": "jiri prochazka shoots down jan blachowicz fight talk ahead potential division change blachowicz responds",
+   "ts": "2026-12-05T04:32:27+00:00",
+   "url": "https://mmafighting.com/ufc/524531/jiri-prochazka-shoots-down-jan-blachowicz-fight-talk-ahead-of-potential-division-change-blachowicz-responds"
   }
  ],
  "stats": {
   "descartados": 3,
   "enviados": 2,
   "llamadas_llm": 5,
-  "prefiltrados": 12,
-  "recogidos": 147,
-  "unicos": 93
+  "prefiltrados": 3,
+  "recogidos": 52,
+  "unicos": 40
  },
  "telegram_offset": 958387804,
  "version": 1
