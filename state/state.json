@@ -2,127 +2,6 @@
  "manual_queue": [],
  "seen": [
   {
-   "key": "ea8ee4d069368cfcc08ee86d3df3b36d67382e2c",
-   "score": null,
-   "sent": false,
-   "source": "UFC Español",
-   "title": "Kevin Vallejos Se Impone A Sterling En Tres Episodios",
-   "title_key": "0a811e4ba596bfb12c432ac79fc32580ab9838a1",
-   "title_norm": "kevin vallejos impone sterling tres episodios",
-   "ts": "2026-11-21T23:50:40+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DZHZlU2xXUUl5cGpxeGcxTGYwc01TZlpuZEU4QVd1YU1paTZYLWlTdjNaenBaZFZCVFVYSmMteFc0NmRoTFBMMlhya3Jwdw?oc=5"
-  },
-  {
-   "key": "83f3e63a42aa15a3c2157caeb758fb4fd2eba998",
-   "score": null,
-   "sent": false,
-   "source": "UFC Español",
-   "title": "Navajo Stirling Noquea A Prochazka En El 2do Round",
-   "title_key": "bde7728aed0f5c273fc36ab0c04c2ae470a8b3f9",
-   "title_norm": "navajo stirling noquea prochazka 2do round",
-   "ts": "2026-11-21T23:50:40+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdUxTUnBqRVBhYUhzZ1huc043cFZ4N2tpM1BBeUQ1Q3BVY2lITjBiUGItSDcwOTVPVF80YVUwQk9Ya1dNMkdTSFFWZWIydw?oc=5"
-  },
-  {
-   "key": "fcd0d463e6ad7fae4e468230b7b968c6bef2bc88",
-   "score": null,
-   "sent": false,
-   "source": "UFC Español",
-   "title": "Brian Ortega dice adiós",
-   "title_key": "d196fe56b7495e3f822fdd35e1adf791cdd5477f",
-   "title_norm": "brian ortega dice adios",
-   "ts": "2026-11-21T23:50:40+00:00",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45MEJEclhMc1hBek9HUTMwOXU3SDNlZVVuSVhGaVlmSGZVVlR6Q3h4anRWYTNhektXZ2pnbHN1cDJIcWhTVFpYSnh3bmg2TW1TQ3JpaHpGV0tNa0MzX2ctQ0NROWpKMFBpLUo0VUp6MUdkM1dkeHFJ?oc=5"
-  },
-  {
-   "key": "26a10f7489fb93110d6ac18a5b65120e4a31f789",
-   "score": null,
-   "sent": false,
-   "source": "Bloody Elbow",
-   "title": "Chrisean Rock tears her opponent’s shirt off in bizarre face-off ahead of rescheduled boxing fight",
-   "title_key": "534f14d7b665ef7d8296f9d94e6e9955c028857a",
-   "title_norm": "chrisean rock tears opponent shirt off bizarre face off ahead rescheduled boxing fight",
-   "ts": "2026-11-21T23:50:40+00:00",
-   "url": "https://bloodyelbow.com/2026/11/21/chrisean-rock-tears-her-opponents-shirt-off-in-bizarre-face-off-ahead-of-rescheduled-boxing-fight"
-  },
-  {
-   "key": "8d3e6ff9966d114ea22cfbeabf02e371d95e700d",
-   "score": null,
-   "sent": false,
-   "source": "Yahoo Sports MMA",
-   "title": "Usman Nurmagomedov gives first statement since Merab Dvalishvili attack, release from Abu Dhabi jail",
-   "title_key": "3ab061cf2c4db4ad6a8a196782a53642e311794f",
-   "title_norm": "usman nurmagomedov gives first statement since merab dvalishvili attack release abu dhabi jail",
-   "ts": "2026-11-21T23:50:40+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNekt4eHVsbGg0T2lnNWlUemF0bDZCRlpXaTdpYXZ3enFQbWlOeGo5Wl9neERPZzRGOGRsMUxITXpNTzJPQkZiQ3ZYZERTcjZEN3BmWVVOV2J5NGFoVnd1Vm5TVEtLRXJRNUpsQU85UFF4eXRaWWRfUk9vUmx2MEZZRlR3bjk0U0ZUbnNXbE9JVmRuN0xFMXRiZnZxNlVEWnhnTVdLT25SNGlGZ0FBTU5jeGVJc3M2dzNRLURSVTlpTFFGVG9wdHM4QlVwWDJRZmRsVmpPc0FJdWZpY3U1dm1jV21UbU5KUQ?oc=5"
-  },
-  {
-   "key": "c43e34da0c72d0bf40e3d4bf8712df66ce35e926",
-   "score": null,
-   "sent": false,
-   "source": "Yahoo Sports MMA",
-   "title": "Tyler Herro scores 50, officials miss out-of-bounds call on Joel Embiid in 76ers' 132-129 win over Bucks",
-   "title_key": "a2edfebce0f9398cc72abac45b1d4aa9607447c9",
-   "title_norm": "tyler herro scores 50 officials miss out bounds call joel embiid 76ers 132 129 win over bucks",
-   "ts": "2026-11-21T23:50:40+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRHBWdVRNN0RnbkpsdjFJYktqZmFyTXFOTURUN0prNkFSanFYTUlaMDBFdEF3VE5fdElPSWpXQi1WNHpPc2pOcGRIY0VPRU0xV0wxM19RamlwWEN4b3FJcHFCSGZvTVhUcnZLLUJ2NFZmX19YbW9JTzF1Tmp1X3o3OHpUdkU1ZDE2c0VRRTRBLTZWT1I4ZnYzQnpLMG9TNmRudFlrSGpPTGNwQkgtTlU5SjZnZUxHZ19XZ1FMMHQwc3o2S053dWtST3QxYWJMT0FQUGZJcnl3M3dpY2hfMl9FTVNiVGZubWYtZWc?oc=5"
-  },
-  {
-   "key": "1ef911a2c0ee59ca6674281808ee6b4c28581d38",
-   "score": 5,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "UFC Qatar bonuses: Navajo Stirling gets no-brainer $100K",
-   "title_key": "863c4a2b6c25a5423f299085086dcfb8a70f30f7",
-   "title_norm": "ufc qatar bonuses navajo stirling gets no brainer 100k",
-   "ts": "2026-11-21T23:51:35+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ2g4SmhIVFdpaDNaMDZPdjc2aXNBblA5RkRxV19tUHJzSjVldWRLTzg3QXlpMV93V0ZrcTQwT3ctcVpTdTFFSnFqVkszSVQ4LWh5clI2OU9US25LTWxBMUJiVEw2anZ1Qm1yOGlsOXc0SnVHYmF3SHZEQUFqd0JKNTNraHU5Q2lIR1FMZzU1Q3RSbGVYNDFWYlc2UjlmRXB0SkVWQzBudEh6bHhBcjdERzJNdy04b1J2YS1kM0tPM1hRTmh3ZE81UlRibDFRMzJkWHNOeVVQNGVEVGZ2eF9SbUdoVExoQzJfZVNwSXVTamtFY0FoNkE?oc=5"
-  },
-  {
-   "key": "12ee2fdb284a5e9bc54cd509a0a837ba00858915",
-   "score": 8,
-   "sent": true,
-   "source": "MMA Fighting",
-   "title": "LIVE UFC Qatar Results: Prochazka vs. Stirling",
-   "title_key": "77abef34ab19d7ef2b1f3aefb1493f0857feca11",
-   "title_norm": "live ufc qatar results prochazka vs stirling",
-   "ts": "2026-11-21T23:51:44+00:00",
-   "url": "https://mmafighting.com/ufc/522605/ufc-qatar-results-prochazka-vs-stirling"
-  },
-  {
-   "key": "a5c0233e14fcb49f113a902bd7c68551748671db",
-   "score": 5,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "UFC Qatar video: John Mitchell blasts Shoaib Yousaf with knee",
-   "title_key": "e9e2f28e6de359e7bb4bafaad4baed7611d05627",
-   "title_norm": "ufc qatar video john mitchell blasts shoaib yousaf knee",
-   "ts": "2026-11-21T23:51:49+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTlhHZ0FjNm5ZVGhqWUZVZ1BPMTlkcEt0ZjJ5ckt3OC1HN0R5TVh1bjZUMGNaT19DNVJuaUxXZUlWSGZwb3BWLXhFT2tRMl91ZHl0eVFMLUZ2VTR6OHRyelF2RmRQdDF5QUhuaGhTdHBNU280TW8taWtnVGZ1VjJNZEhOT005YXNOeXpOeFRnM0x2Zl9ycWFWdlVTT1NzX1NXR1drdjBsLTN1V3lrdk04ZXJSdWhXQ1piSi1qVy1XcWxtYm1LWVEtempFcmlzMTB6ZERRZ2xQQ3dxOTAwMEJTektmSQ?oc=5"
-  },
-  {
-   "key": "1edf93b065ad1d1dda24e9d747f23dbefa1d4b41",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Fighting",
-   "title": "Dan Hooker confident Alexander Volkanovski can beat Justin Gaethje: ‘That’s a very winnable fight for him’",
-   "title_key": "c075c8017696e6a175fbaa76864e8d46cb9ee728",
-   "title_norm": "dan hooker confident alexander volkanovski can beat justin gaethje that very winnable fight him",
-   "ts": "2026-11-21T23:51:53+00:00",
-   "url": "https://mmafighting.com/ufc/522470/dan-hooker-confident-alexander-volkanovski-can-beat-justin-gaethje-thats-a-very-winnable-fight-for-him"
-  },
-  {
-   "key": "89f80968f432fc73904b0506fe313bd7d9e35adc",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "Jared Cannonier vs. Ikram Aliskerov prediction, pick, start time, odds for UFC Qatar",
-   "title_key": "ff1c0a7894d2d8d0e4227dfdf01cc3a94d84ad91",
-   "title_norm": "jared cannonier vs ikram aliskerov prediction pick start time odds ufc qatar",
-   "ts": "2026-11-21T23:51:57+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbWFNYm40VktrTndQaUZFby02T0pyaWtNWnFqaUFjcEp1U09rM2ZkM01xaUJXMzN1MllkaERKTGNkNzdGSWdXMk5DdWlRUWRtTzh3VEJrUXdlMGRRVmJRSl9Td0ZnU280SXJ4dTdqNUtNVmxhZlNiNVBWUjgyNko1UHVqRjNaaFVEa2dkNmdKcmU2WGhjcUQtSE1abUtJeEZ6Zkl3LVIwQ09ET1lQZEFKX3E3V2JndkNSa1otSUY0MDJMOVhyNUZBclUwSXBlWFpYLUhSV0RB?oc=5"
-  },
-  {
    "key": "7d178a5bc09185a4aa3785134ff2080ff83d5b80",
    "score": null,
    "sent": false,
@@ -6116,15 +5995,147 @@
    "title_norm": "ufc saudi arabia video mairon santos annihilates super prospect akbar abdullaev head kick knockout",
    "ts": "2026-12-05T21:42:52+00:00",
    "url": "https://mmafighting.com/ufc/524658/ufc-saudi-arabia-video-mairon-santos-annihilates-super-prospect-akbar-abdullaev-with-head-kick-knockout"
+  },
+  {
+   "key": "f27d6bd598cdbed4e94a69e33f3d03c6046504bf",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "El Madrid cierra por fin 22 años de espera con el Barça",
+   "title_key": "a2f012383ba248e85edffb88c0a4d6fc2ab447f5",
+   "title_norm": "madrid cierra fin 22 anos espera barca",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdTZGN3MxcnR1aERZejI1YTJYdUJZejUzXzFSamhmLXNUNGVrbUgyZUVXZXAwd0pwMkttTktUYkdSZE9QUWRidWFtZFNqcHdXUFJBTHRFZjNpMXJueDkzTmJ5ZEROZFg3WFRaaUdCVWhuWXA2XzZJcEtOa284cERQN0JrRjBoMG1VYjlnbFk0OERwX0xyNzJqRFR1VFVvaGhj0gG0AUFVX3lxTE1GRk9jakNyeXV6MmN1djZsT1hTdDF1VGZxZ2JIWWhEQzdRb2hPRGg1clpfdzlaaW5wdzM3ZnZUYlBnbnJXZTMwTV83bEJtVnJoMEVLY0Z3M0FjM0JpTWlVYlM2R2wtN1RVUmUzSGVKUWtyemlRdU4tVGRwTmJJMEEycWNoTzZaY2dYUm5PaUwxSnFkVHVDUUNwZlMxT2o1T1A2STZCdDc4YUZGSmo1VlJRR29sYg?oc=5"
+  },
+  {
+   "key": "71e99ad908c2a3c10afa362ccb7e578c5d9ba791",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "Nac. Madeira 0-0 Benfica: resultado, resumen y goles",
+   "title_key": "1e534afdbe9e0ff8b061f59e03d7eef378fc320e",
+   "title_norm": "nac madeira benfica resultado resumen goles",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaDJqbEpDLUlFUWxkUkhEYm5URlgwZGZZMW5SNGdtV3g2NG9EUTl0cmIyNGRIZFlNSWxXSG9BV256ZWZCOUV2UzNWRGM3U1Z0Y2p6R1F1Q292Qjk5WUc5WW81Ymc0eVdUNnEwMFBBR1N1TzNoczFNVUxLS3VtZ3RPT2dyQW1wN1o5WmtxcUwtS0wxQmM?oc=5"
+  },
+  {
+   "key": "b8a570643c4f52a8f95cb12b5b19db64cc09b6bf",
+   "score": null,
+   "sent": false,
+   "source": "TUDN MMA",
+   "title": "Sorprende Red Bull con Pole position en Abu Dabi",
+   "title_key": "611989930f2087c69ed0a536f4f78dbdf2ebbb04",
+   "title_norm": "sorprende red bull pole position abu dabi",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObEgxcjNKZmlfLUpKTExGc2Jhd3VNMGhodVh2SExfakN4MWJtOEd5Y3NoWFQ4UzJMeGJTcHloZUp2U3o2V1l0djdUVEJ0NG03QTFUVFFkTWNpck9uRXdQVUpLakc4Q19HenpzbjNubFhEZmtqa0FwYklvREpKUHpVSDVZcnZCd0YzZUkwNUdVZG5tUHRhWGNfd3ZBNDdFVWZoTVE?oc=5"
+  },
+  {
+   "key": "d7a63cff3e1704d94c314b76e0fa5dcd731fe4c2",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "Tercera RFEF Grupo 2: resultados, partidos y clasificación de la jornada 14",
+   "title_key": "20ddfdf40364cba1e328a561aabffd79116336df",
+   "title_norm": "tercera rfef grupo resultados partidos clasificacion jornada 14",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWhoY3B5QUNHUjZ5QkwyamhtTkNzQUhTa0R0UFp2M3NUT1llM3ZvRl9Ydmd3VEhQZVU1Vzh1LUxhUkwyTWVyblByREluSnJYdGg2QmYtRHViSEVYZmI4TlllSlZtajJaNWRUVFhaRFJKUTRYZDlaYy1nQVp2c0RHMk55amZ0enVJZEZ0X19nYlkxREJ0WHYtYzFoOHJXQlVUSzR6b3RIMDhYNXpLS3dsZHdaU0tuZEFz0gHMAUFVX3lxTFAyeE45OEluUW1NSlFWRDdFUVlLRFZGSWY3LUhoZTRSVmdnNnZNU18xTG1VUU40VjVjRGVCM3FMNW0yZ0JhVGlhNUpvSzlneF9xbXhtbUxQWkMtVW1OdDF3SEExZWVadU0xbUVLSXVybklvbTZzZFFMWklDR2swRnNkMzZfLTkzbld5bjctSTZEbHg5blBLY29kVEZ2VGgtR05uUlFNS3hxWTg1Y2MxSEtsUHZVa3NXV29HbUpjRmM4aTBaeXQ0X0F2aHZpbA?oc=5"
+  },
+  {
+   "key": "d0b5424c1d90465a67a15eb357a73b2bfa076d12",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "Esto es Mourinho: increíble reflexión de Terzic antes de enfrentarse a él",
+   "title_key": "1b6550b6c3e182203c26c582524921e8da0b549a",
+   "title_norm": "esto mourinho increible reflexion terzic antes enfrentarse",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3RfdGo5ZVlJSGpLbUpYVEhpSkxCSWh3bXBobk00ZE1fczVfYlYwUjJ5aUtzWF9UalZDNlM4TUpWazNhRzZJdUtOdmlVUnMwb2VxRmUtTEVqYkFuT3dibC1xME9rRUd2TGgwQWFxNHJzUV9pYUhqaHRHZ0lGdUU2ZkdOMGt4bDRjZDhKbmlVLS1aOFh1Z08tamY5MW16RnBaV3I0MTEtR3lWRzVRRDd6YkdtVUk3bmRoOTVsVVNtY19KQzjSAcYBQVVfeXFMTnAzZnJvM1dOUDRQYlBuOFZCZGU1bWhfUGdQbG1wcTJocmk5ejdEZVM2a3JEb1FKbktHbTAwUjh3aVRoS0RFWF9NM2dMQzRSNWVfQXl1dXZIQzIyLVluZ0V0X3Z1ZndWVGozNDdGYlpVeEM4alZUc01qZUFvcWFWdTByTGNVREFKcm9vdnNCSUtjM21EWUpjWi1EbjRnZmpOM0d6Q011SVF6VXZzUmJMSWNJOXc4Ymdfdl9hNWY4bHFpUUxHTzJn?oc=5"
+  },
+  {
+   "key": "b427377fa882c719cb5fa28535407a90ae462810",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Ian Machado Garry says he ‘loves’ Conor McGregor when celebrating breaking his record",
+   "title_key": "9f11c763b4b30059aba897ed030a838bdf93ef05",
+   "title_norm": "ian machado garry says loves conor mcgregor when celebrating breaking record",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://bloodyelbow.com/2026/12/05/ian-machado-garry-says-he-loves-conor-mcgregor-when-celebrating-breaking-his-record"
+  },
+  {
+   "key": "97b18a9a01cf8939b85e7f7eb890acdb678f9f8a",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Paddy Pimblett dismisses fans criticizing Luke Riley’s win in fight reaction: ‘Haven’t got a clue’",
+   "title_key": "e9adf2f49912ae024dadd559641a5b6b2d01b205",
+   "title_norm": "paddy pimblett dismisses fans criticizing luke riley win fight reaction haven got clue",
+   "ts": "2026-12-06T02:56:48+00:00",
+   "url": "https://bloodyelbow.com/2026/12/05/paddy-pimblett-dismisses-fans-criticizing-luke-rileys-win-in-fight-reaction-havent-got-a-clue"
+  },
+  {
+   "key": "012d2e591ec1e11f725e60264d7e3c92f9d84c01",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "After beating Israel Adesanya, Roman Kopylov hopes 2027 leads to UFC title shot",
+   "title_key": "01b8e484d5a6eed80625d477f70f85e22c3ea0c4",
+   "title_norm": "after beating israel adesanya roman kopylov hopes 2027 leads ufc title shot",
+   "ts": "2026-12-06T02:57:53+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1ZMWlBQZW1hYUJuZ1A2aWZpdk00aWUzaGJxUjhrZ2xRaks2T3NBVUtlaVF3T3pERTBZRXBhei13bVVRU1B6VFBlaWFjM3V3Q2VyRV9wTlN2dlVjaWJvZ1NfTVV3WGRQc1JpLWphTmRWbExQY0FLbm05WHlValQwanE5bXJIVTZxbmJ0cUJ2MHIzTGZIWkFLN0xic0s4WjRkSUh1R21SS2ZDVmJNRGhIM25rR0RXWlVZM0d2RVZ3LUZYM01UZXBHUlg1SUxvajMwV01qcEE2QQ?oc=5"
+  },
+  {
+   "key": "e0453367f3465301f5c007e4901ea9495c1c35b1",
+   "score": 9,
+   "sent": true,
+   "source": "MMA Fighting",
+   "title": "UFC Saudi Arabia post-fight show: Reaction to Israel Adesanya’s fifth straight loss, Ian Machado Garry’s big finish",
+   "title_key": "036dd5508eb5f7392927e3b9f4908ce1c016fb8f",
+   "title_norm": "ufc saudi arabia post fight show reaction israel adesanya fifth straight loss ian machado garry big finish",
+   "ts": "2026-12-06T02:59:11+00:00",
+   "url": "https://mmafighting.com/ufc/524805/ufc-saudi-arabia-post-fight-show-reaction-to-israel-adesanyas-fifth-straight-loss-ian-machado-garrys-big-finish"
+  },
+  {
+   "key": "08be3964eb3e82f07b4d03ee3159deaa309d1c3c",
+   "score": 9,
+   "sent": true,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "UFC Saudi Arabia results: Roman Kopylov stuns Israel Adesanya on three days' notice",
+   "title_key": "8b9b6db77418d255f33f8a3e31aed34bfbfcd2c9",
+   "title_norm": "ufc saudi arabia results roman kopylov stuns israel adesanya three days notice",
+   "ts": "2026-12-06T03:00:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTUZBZTVyUE9WWXFObXRhaVliUGxaY05DRXpBUVlJUHRTVTFhMy11Ql9nc2p6Q1NNSjdfbDRjUVRGU1AyNndBVDhVelNuYzVkc1hlTksyTlBfcUJFY3dXcF9LbUpzeW5YQjUwbzMtVXduUkxzMENmckFJaGtMRE53aGdqN3VNUXBxT243Q1lDWUhVM3pzSlA5akJHQ1VLYmJhUXdQUEFfUENqcXRtSzRaSHRlMjU5WldWU0QteS12Z2t3RmFqTjRjV2F6blZGaXEzNmtZbnprSHRJSTBZbk1VTEJtaWd6QQ?oc=5"
+  },
+  {
+   "key": "1b2dbd7214b7324fdd0ba9657d87cf16fe210004",
+   "score": 9,
+   "sent": true,
+   "source": "MMA Fighting",
+   "title": "Roman Kopylov stuns Israel Adesanya, hands him 5th loss in a row in UFC Saudi Arabia main event",
+   "title_key": "371a107f4bf206684b99aa0c60f1a1e22074df51",
+   "title_norm": "roman kopylov stuns israel adesanya hands him 5th loss row ufc saudi arabia main event",
+   "ts": "2026-12-06T03:00:41+00:00",
+   "url": "https://mmafighting.com/ufc/524737/roman-kopylov-stuns-israel-adesanya-hands-him-5th-loss-in-a-row-in-ufc-saudi-arabia-main-event"
+  },
+  {
+   "key": "1521b426f1083f37b4ea63fe01d2fdc2ce58770d",
+   "score": 4,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "Curtis Blaydes: Sergei Pavlovich 'is very beatable,' movement key for Alex Pereira",
+   "title_key": "728dcb681a0d92db98ed7633ddd235aa4f2712b3",
+   "title_norm": "curtis blaydes sergei pavlovich very beatable movement key alex pereira",
+   "ts": "2026-12-06T03:00:54+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNFFSVFVPNzA5cVBBWkQxN1N5N2duREkyUTV5eU44Y2ZPMmgwM3U1Y25Da29MQllvNzRFUGp5Y1BLZlpDOFFZVUkybVF4SnROX1dYZEs5OWVJT21MM01TaDVELTYteWJKN3NhUndDbVdTYXYxcGMtLWJ1VXBjZHNTMlFyclpxOTdsRms5bWRMZzBveHNsWUp5Z2dFcDA5STlGWHNhZkxlV1kwRWR3UDB3NVpiMzlYT3VpNnFrOU4wLTkxZHBfV1BZX2JaZ0N6RTQ2QlNfUUhwenVoV2FYY19PSUFmbm4?oc=5"
   }
  ],
  "stats": {
-  "descartados": 1,
-  "enviados": 4,
+  "descartados": 2,
+  "enviados": 3,
   "llamadas_llm": 5,
-  "prefiltrados": 15,
-  "recogidos": 148,
-  "unicos": 99
+  "prefiltrados": 7,
+  "recogidos": 147,
+  "unicos": 90
  },
  "telegram_offset": 958387804,
  "version": 1
