@@ -2,83 +2,6 @@
  "manual_queue": [],
  "seen": [
   {
-   "key": "7d178a5bc09185a4aa3785134ff2080ff83d5b80",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "Isabel Rivero hace historia: la primera campeona unificada española",
-   "title_key": "5004a0f045e3dee305320d3f9dadd0239eaba86c",
-   "title_norm": "isabel rivero hace historia primera campeona unificada espanola",
-   "ts": "2026-11-22T04:44:39+00:00",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ3paa2pUcWh1bjhmbngxNVFQTlhmQjlFOHJydGNVRWFmMTk1Ym9MTmlrY1Zla05sVjE1Vjg1Zm9XZDhxdkVsQ09QNTVWMHVjSnNZaUFLbG1RMFI2ZF9CeGt3WDJKZngwQVh2b2oyaHdzR2ZQU2ZUN1cySlh5YXMxamFCUlg0TW9FY2J4Nnp0MENONkN6cHFtWkEzZlRCSkVBaXNDZkNZNGFJeDlnR2E2SDM3QTJNWW1Hd2hCMWtVVksxWjBlQUF6dG1vZFrSAcwBQVVfeXFMT2d6WmtqVHFodW44Zm54MTVRUE5YZkI5RThycnRjVUVhZjE5NWJvTE5pa2NWZWtObFYxNVY4NWZvV2Q4cXZFbENPUDU1VjB1Y0pzWWlBS2xtUTBSNmRfQnhrd1gySmZ4MEFYdm9qMmh3c0dmUFNmVDdXMkpYeWFzMWphQlJYNE1vRWNieDZ6dDBDTjZDenBxbVpBM2ZUQkpFQWlzQ2ZDWTRhSXg5Z0dhNkgzN0EyTVltR3doQjFrVVZLMVowZUFBenRtb2Ra?oc=5"
-  },
-  {
-   "key": "3d37f55ec4a33e3cd1a023fedb99c1d6496e6e6c",
-   "score": null,
-   "sent": false,
-   "source": "Bloody Elbow",
-   "title": "Marc Goddard reveals horrific message that led him to make social media pages private",
-   "title_key": "061333057d7510686e824344c362e997d7ee3a5e",
-   "title_norm": "marc goddard reveals horrific message that led him make social media pages private",
-   "ts": "2026-11-22T04:44:39+00:00",
-   "url": "https://bloodyelbow.com/2026/11/21/marc-goddard-reveals-horrific-message-that-led-him-to-make-social-media-pages-private"
-  },
-  {
-   "key": "c5869789107b204e719a646c9e9fff3d5a46fd19",
-   "score": 7,
-   "sent": true,
-   "source": "MMA Fighting",
-   "title": "Jiri Prochazka releases statement following UFC Qatar loss",
-   "title_key": "1984151594bb3eb4ea1a4415ebf1e73b19e1579c",
-   "title_norm": "jiri prochazka releases statement following ufc qatar loss",
-   "ts": "2026-11-22T04:44:46+00:00",
-   "url": "https://mmafighting.com/ufc/522901/jiri-prochazka-releases-statement-following-ufc-qatar-loss"
-  },
-  {
-   "key": "80a7ac8c8c1ebaad4ddf8d23556d90a4f42e89b3",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "Kevin Vallejos predicts his name is on table for UFC title shot",
-   "title_key": "4d94dc061871342dba524f60a44b52eb56219e6a",
-   "title_norm": "kevin vallejos predicts name table ufc title shot",
-   "ts": "2026-11-22T04:44:51+00:00",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ244aHctQm1OdHFleTFRTVpIWldyZkI4U2dYT0xCS3d3WGVNRXJ5bWVzZDRUZTRRUFQ5X0JJMUFmTGZEX0lYZEExYmNTZTJBbW91SkdWOXU5TTlFZEJ6Q3ZETmZUV1dPbzJWT3k2eXdyZzB0cFZ0ZDFwQ1RkWmRsXzROd3k0SGJRNFd5T2RDeFNuT2NOUzZCQUhUOWFJV3JDVnVUWTh6RnNEMFRhV1ZPa0JYREFJZmY4Nk5rdUU1ajIwcVhPd1ZB?oc=5"
-  },
-  {
-   "key": "0c9a9b2dbf688f88246a241408ee4ee23abb15b7",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "Navajo Stirling vs. Carlos Ulberg? 'I need to go back and have a talk with my team'",
-   "title_key": "26ead660d06605c4d32638e824cd470da882826f",
-   "title_norm": "navajo stirling vs carlos ulberg need go back have talk my team",
-   "ts": "2026-11-22T04:44:55+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcXlOUUFlX29jQW1SMU8yelUyZ3hVSGxTSlhiZkxZQ3A2ODRuNmJxODlnZDFIU2tyNEJ0ckc4dEFEdlJ0RjdWeUVDUENGbTVSWFhNVHRrVUlLQms3c1pSdlZ4ZVVWdU5WVnBhQVR6dmNMWVlfekNXT1VJRUZlUklxV0RCaGpNb2RiWDU5Z2FDby1lRG12eVlHRDlkOXowbU1SWEptTUJzNlhNeEpFNWw0d0ZId1B0c2VFRXk2eTFYV2ZCNEJLS0RIQ0loZ09Ray1rRUxId1ktTmNodw?oc=5"
-  },
-  {
-   "key": "d5484492b733a34ef47c37d2941b5a712798a013",
-   "score": 8,
-   "sent": true,
-   "source": "MMA Fighting",
-   "title": "Aljamain Sterling reacts to controversial loss to Kevin Vallejos at UFC Qatar: ‘What can you do?’",
-   "title_key": "b84c031c0bd7233b28ffd17116fff8185b6a1664",
-   "title_norm": "aljamain sterling reacts controversial loss kevin vallejos ufc qatar what can you do",
-   "ts": "2026-11-22T04:45:02+00:00",
-   "url": "https://mmafighting.com/ufc/522835/aljamain-sterling-reacts-to-controversial-loss-to-kevin-vallejos-at-ufc-qatar-what-can-you-do"
-  },
-  {
-   "key": "f7f4418d1d96017a7306ba20dd715a282e479634",
-   "score": 9,
-   "sent": true,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "UFC Qatar results: Kevin Vallejos tops Aljamain Sterling, calls out Alexander Volkanovski",
-   "title_key": "72e22c0755d5c6aaa7d4a9b1e44b07adc28f8636",
-   "title_norm": "ufc qatar results kevin vallejos tops aljamain sterling calls out alexander volkanovski",
-   "ts": "2026-11-22T04:45:13+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNVM1ZEMzVzluaG5YUHhTaXIyRnNtbTQteXY5TzJGQ3ZhMTJMTVFvRm1tNGR4WU5tSHVyaUNKMG4zTUZNaFhwR3FSODZEMlRUUGNpckxCWEZaZC1NNjItWkN5a0JHUGFsVkhwZUpGeTJLSGFoTlNYRnhxS2pzTjZLWEVMekY2NXJNOXFza00wand3U2twMHpIWVdPOG1qekhzdDQ5dURZejMzZnlVLVVIZjRjdjVTQjNodE9jZ3lPbDZEU21BT2t6MGUyVFBXX19jZkJ4dk9mbV9MQ3NpOFpwOW03WjRwU1FLbzNqNnBpWlhQRExh?oc=5"
-  },
-  {
    "key": "b657affbd6985380f95d92d11e172135149a34a9",
    "score": null,
    "sent": false,
@@ -6127,15 +6050,114 @@
    "title_norm": "curtis blaydes sergei pavlovich very beatable movement key alex pereira",
    "ts": "2026-12-06T03:00:54+00:00",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNFFSVFVPNzA5cVBBWkQxN1N5N2duREkyUTV5eU44Y2ZPMmgwM3U1Y25Da29MQllvNzRFUGp5Y1BLZlpDOFFZVUkybVF4SnROX1dYZEs5OWVJT21MM01TaDVELTYteWJKN3NhUndDbVdTYXYxcGMtLWJ1VXBjZHNTMlFyclpxOTdsRms5bWRMZzBveHNsWUp5Z2dFcDA5STlGWHNhZkxlV1kwRWR3UDB3NVpiMzlYT3VpNnFrOU4wLTkxZHBfV1BZX2JaZ0N6RTQ2QlNfUUhwenVoV2FYY19PSUFmbm4?oc=5"
+  },
+  {
+   "key": "8303169fed8a79b20e7559a6cac033a87e66811d",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "Más deporte en AS.com",
+   "title_key": "c6efbc4af6e09bfab3ab7eac10c9d1df73ed686f",
+   "title_norm": "mas deporte com",
+   "ts": "2026-12-06T11:20:38+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9uMFQzNENFR3NBU0dTWUVvcC1jSFpSQklnXzhpVGlZVGpaclc0NjRCV1UtZ09qNTROU1ByS04yOA?oc=5"
+  },
+  {
+   "key": "bd434dd74d82d273311a7e13f0cda3636f31f7f2",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Roman Kopylov ‘knew’ Israel Adesanya would only be dangerous for 90 seconds in late-notice win",
+   "title_key": "1084f18428681dd854146edd30d680ce54199b15",
+   "title_norm": "roman kopylov knew israel adesanya would only be dangerous 90 seconds late notice win",
+   "ts": "2026-12-06T11:20:38+00:00",
+   "url": "https://bloodyelbow.com/2026/12/05/roman-kopylov-knew-israel-adesanya-would-only-be-dangerous-for-90-seconds-in-late-notice-win"
+  },
+  {
+   "key": "628d18d19e5798c39ef26e49af53e65503242d7f",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "El resurgir de Colombo: “Esta derrota me ha servido para crecer como luchador”",
+   "title_key": "85d43f5052dab86c0ed7ded82d88f9db5a5527a1",
+   "title_norm": "resurgir colombo esta derrota me ha servido crecer como luchador",
+   "ts": "2026-12-06T11:20:38+00:00",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0Fyb3U1QkpNNlZsNUVTa2Jzb0RLV0xDX0hnMjFKenpZUG14dVlGbHo0QzR4ZklIQXZFM3dlaHk2U2NvbFVOOWV0YzJIOHBGbGJKNVBYRHVPZXBfRmtmaGRILWxBMUhsX0lsS004SUV0VXd2UlppYVlUdjB4enVydGlLcnZ5MklWQnk0NXF0YUhQOTVSdlF6ekd5azBnM1hmbnRNbDg0akNFaFpMRjExMmFxX09ZRGlING5RQXhod3BCbjAz0gHYAUFVX3lxTFA5SXhaOURjbURJREY4WXl4T1dURFA5S253bEZBOVhYcHFMWE9kaGhpVm5yZlNHejc1RGdiN3ZMWExqd21CR2NmcWxDQW5reTBkMGdrTHZLT2pZcUFac28wRTdIbDBGY3lMNzYzTHY0Y2NVeVg3bkh1dm1LVlhPQ2Rwb3VxYnpDRTBBRFJISWlOWHgtNlJsZGlnczBWQjVDSXAzenhYZjVta2g0eEFqdUdGdHFJVXpTUjZXNGRpd09aUnV2UG40WERzNjVaOTFzazFnTVFJUTExbQ?oc=5"
+  },
+  {
+   "key": "8d8c28bbbf4a0e8a74ce6966ff1e0cd3e4b9535c",
+   "score": null,
+   "sent": false,
+   "source": "Yahoo Sports MMA",
+   "title": "Aaron McKenna vs Jevgenijs Aleksejevs live results update",
+   "title_key": "378b831a7ca4ba7b18a8e0900365c86dead24250",
+   "title_norm": "aaron mckenna vs jevgenijs aleksejevs live results update",
+   "ts": "2026-12-06T11:20:38+00:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXh6YnYxaGtWRlh2WV9jWFNrTC1vN1hTb3ltM3F1SVpleWhPd1A5VDYtNVI5WkxjdnRrZ2h0N1VocGlwbko3emQzakl2Q2xvWFhlbkZPaTZ3U2YyalNwRjhnSTRMdkpXeE1oMGJQdVZRS1NJQkdhd2RIVVA4RDZpczJVLWxscm8wU1dpVkp5UGRCeDBCTV91OQ?oc=5"
+  },
+  {
+   "key": "d5843003054827fb59f819e3ba9cc5ec883b444c",
+   "score": 2,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "David Benavidez dishes out more pain, wins another cruiserweight belt",
+   "title_key": "54879fa8b8cb04e4031daf3f311fc5c5180ddc79",
+   "title_norm": "david benavidez dishes out more pain wins another cruiserweight belt",
+   "ts": "2026-12-06T11:21:29+00:00",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHpBcXJqNDlQbmstaTZmaG5tdzRPaS1EcEdzeVFlQS01R3d6dF9KNlQtQmt4Q0dmZkcwVkxGRUZYUElqS0VJSVgzSzBVTEdPeHRpTnAwcWxvMnVIMW5vRzZnd0NMd09xanBQamhuQmhRVU11MlBqSkRhMGkxVXBFdG5VUUhobHVyYnhCd1J1WXVxdEk5clVvblBpazdUUzNEell0Z1pTSW9GbERfNDUzRUcwaTRmNVVOUHhzdlZERDA0Y1FIZGJrMk1oM2E?oc=5"
+  },
+  {
+   "key": "02071455adef069d41a76558acbeb68663e1fc74",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "UFC Saudi Arabia video: Uran Satybaldiev rallies from brink of defeat to TKO Ivan Gnizditskiy",
+   "title_key": "82c4f33d29adb556fbcc9673b43b30a721156446",
+   "title_norm": "ufc saudi arabia video uran satybaldiev rallies brink defeat tko ivan gnizditskiy",
+   "ts": "2026-12-06T11:22:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUVHTTZka1ZNcDNWWl9EQ3JmYTl3WnMyRWZVc0hYVUVKeGVkSXNEVGJUeTVJVkJKUUI1N3ZOUFcxTFdWV0RxR1c0czhCTFlJNkp1ZjByWFhNZnpfTGgzUDhaZEVfSzlCM3d0MU9CUnBiWFZXWU5aYXZHaHQyRHZ0OXQzLU0tQ1loYXhBYV9VZGFHWmlvS1dRQ3JuVkhCQjBJOUZLdmw0eVpsU0x0THFqaWJZVlc5QTRUdlJCQVl3aVlPRHl2UFczWGQ2VlQzVGN1Z3dodFhSRQ?oc=5"
+  },
+  {
+   "key": "0133a55aeeef6bc356761af9354a51b638dc94ba",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "UFC 335 gets shakeup with addition of two fights, loss of anticipated debut",
+   "title_key": "7d3f98e0daf83ccf6c5daa475f59b0180db34c75",
+   "title_norm": "ufc 335 gets shakeup addition two fights loss anticipated debut",
+   "ts": "2026-12-06T11:23:06+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONUVQSVFoR25fLV84VXdNUG9ZVmRLSXJEaUo0VG54QjR3OFpxanV0ZDRwNEtFMTZtcldnV3NXWkxYZDBZaFROcFdjZ2lMYkdQWTV5aHlrdVNFWkI3LUd2YktNV2hUc2NiMUpUMTdSZlFTd2g3cm9DNjYzZ1piYWoyLU5Fb2lyY2FpYlZWaG50UEZEQ0x6Xzd0Y1hpQTZ4U1lSblExcDlzcGR6TjNGY1lEN2dPbF9IUjFSaWdEeG5jNFB5NEdrUEdRek5kWlR6Z0Q0?oc=5"
+  },
+  {
+   "key": "4113d423186ed9814aeb1a6505043de425e69531",
+   "score": 7,
+   "sent": true,
+   "source": "Bloody Elbow",
+   "title": "Israel Adesanya reveals injury he suffered in first round of UFC Saudi Arabia main event",
+   "title_key": "375291e0b2841287097cdd62cde332e29d983141",
+   "title_norm": "israel adesanya reveals injury suffered first round ufc saudi arabia main event",
+   "ts": "2026-12-06T11:23:54+00:00",
+   "url": "https://bloodyelbow.com/2026/12/06/israel-adesanya-reveals-injury-he-suffered-in-first-round-of-ufc-saudi-arabia-main-event"
+  },
+  {
+   "key": "031c3d48a260e86007eb0ee3db333aaed51e8edf",
+   "score": 6,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "UFC 335 undergoes more main card bout order changes following King Green’s late addition a week out",
+   "title_key": "fc40d4b4f75d021f66ae4e9ab4557515db781757",
+   "title_norm": "ufc 335 undergoes more main card bout order changes following king green late addition week out",
+   "ts": "2026-12-06T11:24:09+00:00",
+   "url": "https://bloodyelbow.com/2026/12/06/ufc-335-undergoes-more-main-card-bout-order-changes-following-king-greens-late-addition-a-week-out"
   }
  ],
  "stats": {
-  "descartados": 2,
-  "enviados": 3,
+  "descartados": 4,
+  "enviados": 1,
   "llamadas_llm": 5,
-  "prefiltrados": 7,
-  "recogidos": 147,
-  "unicos": 90
+  "prefiltrados": 4,
+  "recogidos": 148,
+  "unicos": 80
  },
  "telegram_offset": 958387804,
  "version": 1
