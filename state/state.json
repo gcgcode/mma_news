@@ -2,171 +2,6 @@
  "manual_queue": [],
  "seen": [
   {
-   "key": "19ea7ca32032b04199fbc6a2aa600213512c0ce1",
-   "score": null,
-   "sent": false,
-   "source": "TUDN MMA",
-   "title": "Deportes extraños: El hurling, ¿qué es y dónde se practica?",
-   "title_key": "496a9839a34957215f9b8869ee0f3faccf02b906",
-   "title_norm": "deportes extranos hurling donde practica",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGNtWE14LUI5ckpGcENlaHdfay0zUzBZSHJJLU1lQS1yaWFXWGhxaXBUWV8zRFh5UjBzS2ROZ19fNnM0RUVVOVdMbG9paHREUXc5NFdLekxhZ3VMdTJ6NmF5M3BMM2xYb3I4ejhJUFVhcmxmZndVeXZJYUtGQ2g4V3hhR294bEU?oc=5"
-  },
-  {
-   "key": "26013a67ec26b508cedd3cbdc151517cf81928b7",
-   "score": null,
-   "sent": false,
-   "source": "TUDN MMA",
-   "title": "Lazy Boy Rodríguez presume su nueva casa en Las Vegas",
-   "title_key": "fdf6508f676dc906beac2e223e45ea42199dacb2",
-   "title_norm": "lazy boy rodriguez presume nueva casa vegas",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMk42NndkVUpEWHppMlFPVmN3RjRLdnBsUjVTM0pZU2g5TVVlVFR6cURsNHZEMHBxd2JmbzVVQmZUZUhlVEwwekdXaWlLMGRBU2FySHo4Um1CU05vZFl3bV8yTWFmcEFRZ01zdF9mY3FkYkoyZHN5ZWU1TG5LNFZxazZ6Q1liRjZOMnpnSQ?oc=5"
-  },
-  {
-   "key": "9486273427d7185c9f0b281f5945a4f2d7ea5794",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "Comparador: Chelsea vs Ipswich Town",
-   "title_key": "da1e4d52ae3a264181ad93bc9a1b6a0e773374b1",
-   "title_norm": "comparador chelsea vs ipswich town",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjI1a25YQktxV2dDbW5tai1LbUpUamtHLU9Tbm5qM3ozeHRQVHBabXVYN29QZ0VOZnQyaFhMSXk5ck9maVZwb3c1TFRmaXFDYnJHSlZHa3I1N3FaYmNBYUNjOTdZc0c3SUFBZTR1N2xMM0ZpRXdiWXJLV2VKN1J1dGFkdXktYXZlT2o4Sg?oc=5"
-  },
-  {
-   "key": "509be9755a4b6be5bc2ee3d07c52586897c2f7e8",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "CD Santa Clara 0-0 Oporto: resultado, resumen y goles",
-   "title_key": "de84f8a2de40e836cc2c6b945a2cec9da6b2a45a",
-   "title_norm": "cd santa clara oporto resultado resumen goles",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTk5zVkhoWkN6OE4yWmxRM29GLXFHN1VIcm1qcXk4aGdRLWc5RWdCazBBRUZoNFo2T2NETy1fV1NMdXpGdy1iQmp5dUR5bXJEWmtIRy1sOHduZE9VbnlxOFhvZHVUcW9leGxwd3JXZEVoV2Z6LU1XZ1NaTDRLV3F1ZEp6TkdoTHFRMWtGODhMbmlaV1U?oc=5"
-  },
-  {
-   "key": "f8b0765160a649083c8fe259f474451056baff80",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "Alineaciones Lille vs Auxerre, Ligue 1 2026/2027",
-   "title_key": "adfd335c33a6ceeda21ecaef8130810ffaff549b",
-   "title_norm": "alineaciones lille vs auxerre ligue 2026 2027",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORllPdzItQnNBdzktSW1md240LUtaaFVDcWlNbWNCVkJYQnlqWVhzX1NTek1COFJYS24tb1dPU05SRmxlWVVQeWZDZDI0Mnc2aWFza0REamxWTGVoM0ptVnVlb1BGNC1VQVVaR1lnWGJMd3d5VDRUajJ3U2lMLTZjMlA3VlUtSjVhVGd6WWlTM2MtdDBnRWFvUkNOX2x4d2UwaWtV?oc=5"
-  },
-  {
-   "key": "0b4c80921ca9c88bf6f49ee0025bfcf11fde57fb",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "Aston Villa vs Crystal Palace: estadísticas y datos en directo | Premier League 2026/2027",
-   "title_key": "8bc834e9b7be4f73058f7f554444ff7411575903",
-   "title_norm": "aston villa vs crystal palace estadisticas datos directo premier league 2026 2027",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY21MMjg5N21pVVlaYkZTLU8xb1h5Y1hLV3R0Z1VNMDAwWC1VVklpdWs4enRsUG40NzdFRkxjeFRVbG52RWRZN2dfcnFRSElrY1JJdVFROUdMd1MtN3VxZjc2UVAyal9Na2FNamJibDlZb0xVZ0lVTWQ1T3pDWlFPdUhjN2xQZHQwNlZsNV9LZElaN1lXQ1ZIb0N1azZ2dGtJTEdRRDduZw?oc=5"
-  },
-  {
-   "key": "0bff8e69ad8e3869f45459f22f767f34cebf3855",
-   "score": null,
-   "sent": false,
-   "source": "Marca — UFC/MMA",
-   "title": "Los aficionados del Manchester United bloquean el autobús del equipo y Pochettino interviene",
-   "title_key": "dbb4de60e4799c37a8effe8e6c9702212d8e12b4",
-   "title_norm": "aficionados manchester united bloquean autobus equipo pochettino interviene",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWRGSTJGVjFCWWlzNUZRcFA4dTAxa1lQdE1sakt1RktyZVczMkJraFpxdHQ5R1g3bXc3LVJiR0VpQnVVSWVTVzhFQVNIeFpPSjlIM3Z5SFRGcENvWUdvZmxaR25IRHducm9KczlfTXZrY2dveVo4ZU9IU1NxSG5kbHQyaG9US0lXX01FTW9pTDhERmFYS0NrNFBaR0pVWnR6ZzR4QlRLRWhJMVpMSFV1WWhodU5FMV85RGZ3V1NaakZpZ9IBxwFBVV95cUxPU3pTR3FzdF9md2JYMi1pNUtaOTJtVjZpQjVmWlYzUWJhdjA5S0ItRER5dENmVzJHU1cxNFZ6RWpCMkN1TjMzZkhYU1VpU2NTVG1HSVU2dTFaZ2o3QVZJR0VGazVtaDdpZWVnLWZYTmhybDZJRVVnVHpxejZRQ3ptd3g5MUFxbUk3VVlWNjRiQ3FYX3pNS2pvYXdpOXg2Ukw4ajcydElXOXBYVFcydUxFenc1LU51M1pKa2xuVXhCcjJxVTZhbU9j?oc=5"
-  },
-  {
-   "key": "37c97a13fa983d2f934658aa040856bb676b3945",
-   "score": null,
-   "sent": false,
-   "source": "Marca — UFC/MMA",
-   "title": "Un ratón irrumpe en un campo de fútbol en Arabia Saudita y segundos después un jugador recibe una tarjeta roja",
-   "title_key": "32588f05fefc44fcd3d61df00c098ac8dc3a013d",
-   "title_norm": "raton irrumpe campo futbol arabia saudita segundos despues jugador recibe tarjeta roja",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeTgwQVRvRGhVVUlBNldtVVBEVGdMZkpiRVhNOFZvNnExOHN3bHhOVllmTmIzYmxVVFAyN3l4UTRwUnNEZDVNTEt0eWtPVWJqQlFHSFd1bnB2OWZOY2ROYmZrOGhqbDUyVUItcTdtUDFLa2lEUVhTWTFKV2UzMGl1eEFiMFBiQzdOWWhWWFBUekdUVklCXzJEZ0xLMEpETUU1bWJTNkk2OTZkczItYk5ycTFhclU1VGlkVHpyZkF1cVl0ZHRvdl9DU3ZVOWNBbzZUaWfSAdcBQVVfeXFMTjlleFc1NU53c1ZIcVdSdHRQVGtRNzMxMVlBSm1HRkVfMFhqTTh1b3pZT3dMOEhUUGJudVNtUVhpLXRCcjRIMGVPemt1cFlRMi1HeGYwZWdySi1nTXV4UDFiTEZOdFNnMEZzQVV3VlJ6YldaQkdlQUFROUd1a3dhdGFhUS1tSzlvY0t1V1FrOWE5TjdxWHAwVWxjcFlZbERmNENpMTZzQkEwNjVUMkFFM21JTXN2ZFB6ZlR2TW9PLWVUM2tnWnlpLTZXQkhHWENuQnVWTHFNYUE?oc=5"
-  },
-  {
-   "key": "d08f2c4f6899de6a9d7aa332929bddc83baf2fbe",
-   "score": null,
-   "sent": false,
-   "source": "TUDN MMA",
-   "title": "¡Bruno Mars aparece en función de lucha libre y pasa lo inesperado!",
-   "title_key": "67f8c45e9454400230a1f46ab57922078416daa6",
-   "title_norm": "bruno mars aparece funcion lucha libre pasa lo inesperado",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnpuUlk2SjE4ejZhYjZadmxJSTJZVG5wV2ZGRjM0VWdRbkQzaWlGN3ZJTnZhYzh0dUdHbTk4TzYxQ1JGR3FHRUVjb09xZHU4bEY2MmlLVGhzblFfeFVXb0lxOXQ3aXNwLXpCTUdjcEZoTW9CUnl3bUdxcnVzT1RPaTlITm5qTFNMRkJuRXRvVEo0Qm55TW04WGZTQ3h1OUdWZXJIamN4NWpBYUNiTkVHUi1wVjItUEtFaEZwZGNxLXE0QQ?oc=5"
-  },
-  {
-   "key": "d2f86c268fa1704a92f8547b427f9190ca5f1f95",
-   "score": null,
-   "sent": false,
-   "source": "TUDN MMA",
-   "title": "¡Bruno Mars aparece en función de lucha libre en México y pasó esto!",
-   "title_key": "61e9ea3f11cb3866f36a061aebda8a9d3e9dab5b",
-   "title_norm": "bruno mars aparece funcion lucha libre mexico paso esto",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFczWTI5V193YWt1Nk1GRVhDRUdUVG50R1FmSk5wQW5vUXRkRElfVkhkY2s3VU1RTzRSUjdtOTFjTVJPR1g4R0s1NWJqZkZIRVQ4MmpnUmtPX3UzMmhLWHZ3NmlneVBGVmVNUUN2blRjSWpUZFVGQnU3TTZEVFJIYjhaUTU3dE1jVV8yNnFhdE1RTmY5YnpWbHQ1N2p4TDdBMTUwQmZGTm9pdWxoa29qMjBB?oc=5"
-  },
-  {
-   "key": "7613fa712589ae7190bde4c9c361834eddbcf078",
-   "score": null,
-   "sent": false,
-   "source": "AS — UFC/MMA",
-   "title": "M. United vs RB Leipzig: estadísticas previas y datos en directo | Champions League 2026/2027",
-   "title_key": "fe7d79a4981ce5d35f7e907dce8ae8db83516e0f",
-   "title_norm": "united vs rb leipzig estadisticas previas datos directo champions league 2026 2027",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcXEyTHNvekp0bldFb3NMcjQtQ2xCdzFrS2RlSlhndkI1eXRSNTlHSm5VUWRYUG9KQzFVeFNhSHpGYTFkVy1PUDdGMDlGVG01QlVhMDFldFRsZ3FuQ0JTZVhjdDhORVZHNkNla2dESFNKZ3J3QndlWE5qQnlQd3lDYXFyVEtDODhobmxFajZKT3hZSFE?oc=5"
-  },
-  {
-   "key": "500f147dc0132ef9eb5597a187c0fe0d0d9900b5",
-   "score": null,
-   "sent": false,
-   "source": "Fox Sports MMA",
-   "title": "NBA Predictions, Expert Picks, and Today's Best Bets",
-   "title_key": "7f35800ef6e1911ade4ab30da89379d1186137dc",
-   "title_norm": "nba predictions expert picks today best bets",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRN0hvLWNyU1FYMFdDS2E1UVIzVHZpRHBUeGxNYUZMaFFDWlhacXNvQm5qdXJpM3REMGkwQ0g1eDJDaGVhbE9jQWhFVzY0NG4wNU0zSQ?oc=5"
-  },
-  {
-   "key": "fd4f476ba0b9073dd2c44afcba3a6f0accb0b0af",
-   "score": null,
-   "sent": false,
-   "source": "Yahoo Sports MMA",
-   "title": "Australian Open winner Joaquin Niemann immediately suspended by DP World Tour",
-   "title_key": "55bbe8745a04937207a5d6c9277ab8ece9c882ac",
-   "title_norm": "australian open winner joaquin niemann immediately suspended dp world tour",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjA0R0RVRWpXVW9GTVZDNmg2MFp5WVFYNVpaa2Z5ejBzNUg0N1NUY0E3clhUOE45c1FoQUJ2TENWcl9jQmdwRTBqbUp4dGZQRWlhaXhkQTFDT0F2QUhZZDdwa05uSG5UemxXbTltOGdhTm1Ja2ZvR3dLdWZNczYtdVBXSlFQcV9EZ0d6Ym12OA?oc=5"
-  },
-  {
-   "key": "989e83de08cf76895756c551bef0f6608ace7f01",
-   "score": null,
-   "sent": false,
-   "source": "Google News — MMA breaking (EN)",
-   "title": "Jiri Prochazka trains in snow as fans joke gloves on log signal retirement",
-   "title_key": "4d561a5916d764f47765015a60076d5dda0b9639",
-   "title_norm": "jiri prochazka trains snow fans joke gloves log signal retirement",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0eGx6RWZnVEJRSmFyNHlOTFVUZ09uM2ZMWlZmeTFaUmxPQUpNOTV1SzJ1a3ljeG5RbXRGbGNIQzIxcXRxS3V0d3ZfYkJXak0?oc=5"
-  },
-  {
-   "key": "2e2e517236d4a434904d54e4f640cd356731de5a",
-   "score": null,
-   "sent": false,
-   "source": "Google News — MMA breaking (EN)",
-   "title": "Massed Modular Aircraft: Seven Firms Picked to Replace the Reaper",
-   "title_key": "581e1f598495a0ba76ae67d6de4db60399bbb759",
-   "title_norm": "massed modular aircraft seven firms picked replace reaper",
-   "ts": "2026-12-07T10:30:42+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWN5MGFkM3d1VVNmeURPX3ZBWmpFUG5JZW84ajloTVN4NklJVlVfemhBR0tWUUJRVVZTczJfc0N3bnZnSTBTaThzdTlzNmNIMzJlVnVYM2dHT05HSXhqYWRzRkpiUEtrT0pkMUN2X3B0bFN0U0ZpT3Z3dmlUT3lEN3VNd2ZtOUxhMURxd2hDTGtaSkU2TmZLZk5WN1dyejZTbzhmZ3VfcDFOZ1E?oc=5"
-  },
-  {
    "key": "8fff219f8f77380b93425db5e7df0df0e5008c15",
    "score": null,
    "sent": false,
@@ -5423,15 +5258,113 @@
    "title_norm": "ex ufc champ aljamain sterling says tore groin raf 16 loss",
    "ts": "2026-12-21T08:23:04+00:00",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdE55ZzRvbDJzaHhqSV9FMVZNSGx2NFNmbTdydTd2ZFR6U2htUjVHRmJPSmtOSzhPdDBJZk9PSXJpclFWMGxMcFo3OXhSMEdGUmxNRV9VU3RNSzIxZl9vZGFPWHowc2pvLXVJWmRlWFZsMXgtRjhRQy0tS25KZEhYaDNVZ3hOeUJMQmtvSUx5bWRSbXBnVXhIVE9GbHpNX0NGaWQ4dVNyNmIyWVVUbWxwdTBMZ3hOYnhxWkQ1M2d5eW1lWVZnYmxEdmdqU2Y?oc=5"
+  },
+  {
+   "key": "4848be53d5281ae0b01debab57e725c8668a6f19",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "¡El Bayern Munich se pone navideño! Sus futbolistas sorprenden cantando villancicos",
+   "title_key": "98536a069b633f496ced823603040e21cf04bc3b",
+   "title_norm": "bayern munich pone navideno futbolistas sorprenden cantando villancicos",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcDNMMHpqVUx5NFgxdDc3OWVnaE5FdHp3NzRQbTN1b2QzdUlFZm9rbWlQeExPaEVTUVRTTVZVV2pTNUd5MHAzaEt4TFdIRGZ5Tnd1M2lLNTExTEdxbDRpb096bEUyaUFaTndqNml1dFV5X0xkTjZ0V1dtMW9lTEEza1o1blY1dHVDNXk2bC1DTFk2cGhSc0k4eThRWVdhNThIMnFtdTNyTmdwYUxMUFVwUnhZdW9XeHZGaU01R1pfcF9SREphY0tpaFNTWWfSAcwBQVVfeXFMTXAzTDB6alVMeTRYMXQ3NzllZ2hORXR6dzc0UG0zdW9kM3VJRWZva21pUHhMT2hFU1FUU01WVVdqUzVHeTBwM2hLeExXSERmeU53dTNpSzUxMUxHcWw0aW9PemxFMmlBWk53ajZpdXRVeV9MZE42dFdXbTFvZUxBM2taNW5WNXR1QzV5NmwtQ0xZNnBoUnNJOHk4UVlXYTU4SDJxbXUzck5ncGFMTFBVcFJ4WXVvV3h2RmlNNUdaX3BfUkRKYWNLaWhTU1ln?oc=5"
+  },
+  {
+   "key": "da9e219d3d55b9aa76f42d052bbc720560aa24d5",
+   "score": null,
+   "sent": false,
+   "source": "Marca — UFC/MMA",
+   "title": "¿Puede Wake Forest aprovechar la mayor debilidad de Arch Manning en el Rose Bowl?",
+   "title_key": "15c7c09857a09dff0c7b8377a7badd6fc2995a1b",
+   "title_norm": "puede wake forest aprovechar mayor debilidad arch manning rose bowl",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3pneGZwVnVQYWpwR1Q1R3UtQ3NvSW9CV3lDR1RBaDNtbkEtVGxGSFlWN19sYl9TUlAxQWNBRmJuWkp0Y21hcnY2NFVUZzBjem9jdVRvV2xCbnp6bkpINHByTmJaSHlZc2JndVR1Ty1tMkZKaXRQNzRDTG1ZTEpsNEZTQjh6b1pkemFGN29uZzFTdWVSY2FLcUx1U2ZrVWtvSkdGbE85QXhrc2IxVkxid1laUDV1aHo0aGI0eHQzb25NaHpVTGVN0gHMAUFVX3lxTE5GQzFtYzNFa0tiUHZFYndQMkxfXzl2czR3YW41b3Rycnk4RXg0azJmTl8tVDlRcGRnN3pZUVQ1eDNNZlhMQnJDeTBJT3JSNGZSY09VU2gwcGNVREtfY1ZoNVNGdXRsS18xbFU0d2lMNGdSOHM4SDVLbWFXbXF1MzB1ckwwSFBIT0xhb1hxWHBxSWE5b3FsTnNubkJwT1RuT1JaLUpvMkx0TFZFd3NlanVnSU93V3RoY1pVRFd6Z1VSbjk5ZnB3b3lIRmRmVA?oc=5"
+  },
+  {
+   "key": "3701c5231f5dddff847bab56d05bd71aefdf9470",
+   "score": null,
+   "sent": false,
+   "source": "AS — UFC/MMA",
+   "title": "El brutal recibimiento de La Bombonera a Messi: pelos de punta",
+   "title_key": "c3e6ab70d73617eb9a11177169642158a1cd3a4d",
+   "title_norm": "brutal recibimiento bombonera messi pelos punta",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVFVNUJmaERLTHZ0Rm1ycXNIQUNhdGdKMV9DcW5ERGxFUm42TVFyUWNFRnZNbHRreEMzMXg3eEY4Yld6Z0MzMGpJTVA4TDlLTnJMY2ZaNVhqMVZUQTJUQjBUQkxybWY4a2QzUnZReFktdzRtV2RBNlN5ZWJEbG9qeERfSU5KT2swRWxDR0VvbWhSOEFESjBwQWxmNzNKU3BEbWluaWhrNzVOX1MwWDZ4TkxUVHJDcTTSAbcBQVVfeXFMT2VRVTVCZmhES0x2dEZtcnFzSEFDYXRnSjFfQ3FuRERsRVJuNk1RclFjRUZ2TWx0a3hDMzF4N3hGOGJXemdDMzBqSU1QOEw5S05yTGNmWjVYajFWVEEyVEIwVEJMcm1mOGtkM1J2UXhZLXc0bVdkQTZTeWViRGxvanhEX0lOSk9rMEVsQ0dFb21oUjhBREowcEFsZjczSlNwRG1pbmloazc1Tl9TMFg2eE5MVFRyQ3E0?oc=5"
+  },
+  {
+   "key": "811395377669da4f423274fc5d0fa444fbe245dd",
+   "score": null,
+   "sent": false,
+   "source": "Marca — UFC/MMA",
+   "title": "Otra figura mundial que se asocia a Ilia Topuria: Luis Miguel entra en Mr. AB",
+   "title_key": "f66f7de3f3ee21a725d5b99f83fa7b4bcac09922",
+   "title_norm": "otra figura mundial asocia ilia topuria luis miguel entra mr ab",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0ZjTm9oNDF1RnVWQlpzMnp5Mi1yV3F3RmZyMkNGWHl2emt5c0VsamxoTUE0MktnVjVJWV9rX1EwRU5ha2NNRVRqNGFpNEhSMW80ZnFCTUE3MlplWUtTWGVROWV3T3JtOVdUd3BtOVZUbjhwRno1ZVk0VW9WZDNrUmpNUC01SHdHU1BaSWNFLVFhOFh0clVkOGN6NUtnUXJpOWdyU0NkNGlJemtSZmfSAa4BQVVfeXFMTzROWHlSLXd6Wm9HS3FsS2hlalFHZlppdHVndkpKekdENW5lNktISkVKT0E5MG4wcjFjdmZfdE5yMldNWDVQZ3dyd0lHU25hel93UEZXeWtNUXdqNWFnd193Z01zcGNNanhGVmctWkVKcThKLTRpZXphOGdScGJwNVkxVzU0bmxSdXBHa1VoVmZYWkZXNTRoYmE3SzBFVGFsZ3lNZU5sckE5c3VTa1Fn?oc=5"
+  },
+  {
+   "key": "0089686fc6ba0e5ee46eaac3e4abf78c39023e80",
+   "score": null,
+   "sent": false,
+   "source": "ESPN Argentina MMA",
+   "title": "Noticias - ESPN",
+   "title_key": "662064a5dd7f8a85739c486058e42a9fbb0639a0",
+   "title_norm": "noticias espn",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCVGozb2hZWHRPWVhYdHViVVJzRHoySjF3dHFTQ3ZsOWt2NEM1X2hsMW1pUF9TWjdJZW0ybGQ2aWwxbENrcXJGWTAtLW5Yd2xxaUlabEFiZFRpSC16Q3ZYRnBIQjI3RXFVenhrcWpsZGFwRUNBX1p3c2N3?oc=5"
+  },
+  {
+   "key": "2e681366b478b5f42dd463788f4b6d001f71370b",
+   "score": null,
+   "sent": false,
+   "source": "Yahoo Sports MMA",
+   "title": "What a shot by Jake LaRavia, 12/19/2026",
+   "title_key": "dc9cc6703188edc56ebe93a01dadbe8c8f8d269a",
+   "title_norm": "what shot jake laravia 12 19 2026",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMODhDeG02RGVOdGhEeHczZXRTZWNzYWVwTjVfcnAzbnIxRm1lVlB4ZVdwaUpIdnJRbU9rWkJnanpsd0NudUItdXlMQ1ZiS3pvVUJNejRTa3hYdk5sYXFhaTZ0TVlRdDY0czh2XzhnSGtfVFFSZEtBbWJuUXE?oc=5"
+  },
+  {
+   "key": "b57be06b8f3ac851f2e38fa706cedb2acca766a8",
+   "score": null,
+   "sent": false,
+   "source": "Yahoo Sports MMA",
+   "title": "Nelly Korda meets with young fan who went viral imitating her swing at PNC",
+   "title_key": "8ee0fbaccf81d848c10c5bffc43c2bf2b14e1569",
+   "title_norm": "nelly korda meets young fan who went viral imitating swing pnc",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeEUwMVlnV2ZuZEhpd2piaVZmTWFBMk9NYmVvMnpkdVdrS0RsT1ZOdmI4Q1pPUzg3X3RPanJtTUxOc3ZGYl91NHhZWHVBVVZiV2loWkJQWmtVX2VSbm10MHBQQkxmbnpZelJQbGFqX0p6cUFlbjV2c0Q0b05Ka0dTZw?oc=5"
+  },
+  {
+   "key": "ed8a4997c6fdfcf8aceabfb4f831997c1a572aa8",
+   "score": null,
+   "sent": false,
+   "source": "Google News — MMA en español",
+   "title": "El Topuria más crudo revive su pesadilla ante Gaethje en la Casa Blanca: \"No podía ver ni respirar\"",
+   "title_key": "4e9b60cb7aea1b491c6dcf4160e02b0bd53c4a98",
+   "title_norm": "topuria mas crudo revive pesadilla ante gaethje casa blanca no podia ver ni respirar",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQm9WNmxKdEItb29zemhKOGdDeG4xMTZhN0cwMVp0SUNoZXc0b1lrRHRsS2QxUVE3UkxSNWlPQk8xSUVWVnpTVFE1MjFBcjZGTldxNTZVanJnWmd1R2VlblUzOHlVNGhIZG5rc0JUQ0FFSlhtTldBZEJOVzRWYzF5X0E4RXVGMEhBdzJ5UHVuQU5aMWZZbjJFZ2JEeTJieHpWZXZ3TDRRLWxmQkRscFRocmpJbkJVMURsOUx1azln?oc=5"
+  },
+  {
+   "key": "312d7d67d27585c28f29b28c303464507bbfc47a",
+   "score": null,
+   "sent": false,
+   "source": "Google News — MMA breaking (EN)",
+   "title": "Watch the newest commercials from Target, Bud Light, FanDuel and more",
+   "title_key": "02c48c8c342ec0827e17c9b39f7a8092df1d49ed",
+   "title_norm": "watch newest commercials target bud light fanduel more",
+   "ts": "2026-12-21T17:59:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMUQwWWh2aWRMZHBnenZTeERBaDVzblowUWJLVm1yS3dBaUpoenhoRFFSckZVcVlYc3RqYlFQT0lsOEgwZU05LWdWMGFWcEt5d3VYNkQ4aFBuUjZVaTRGVWx1eWZGSFo2bTZNeVpkTk1vRU9kNUM2bDAyZjY5NGQ2YjdTaHduQ3ZxM3cxTTAwVXVqYWdabEpSSThCNnNDeElJbGc3MFc5LWd3VDlwOVpJZW02RHRPUXRRYUpNZjMxRTg1THJ6c0FVZUw1UUxESVVfOEtqajdKbmloRi1oMFBSZGszRVcwVHc?oc=5"
   }
  ],
  "stats": {
-  "descartados": 4,
+  "descartados": 0,
   "enviados": 0,
-  "llamadas_llm": 4,
-  "prefiltrados": 26,
-  "recogidos": 138,
-  "unicos": 84
+  "prefiltrados": 9,
+  "recogidos": 140,
+  "unicos": 80
  },
  "telegram_offset": 958387804,
  "version": 1
