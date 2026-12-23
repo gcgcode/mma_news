@@ -5522,15 +5522,92 @@
    "title_norm": "ufc legend if justin gaethje doesn retire should fight conor mcgregor",
    "ts": "2026-12-22T20:42:19+00:00",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUlM4d0NlMEZTbDdUTkRDRlNPeVFtZk9CMVBBYXlBVUdadXRkX3F5NEEwR0ZlRjc0dU4zUHlkYm16bXJLWXJVdnoxd2NZMkZoRUlISzZRSndKS0JHV1hmUF93NGhJQW5jMmg1ZWpSc3FTMFVSTFBJdmUwQ3FNOWNJamNuOC1VNWRYSVB1bXhQNXhDQ0pVbkJnX3JMUmZIYXNmMWF2WndIX0gtOE1EaVRvdDdPem5zOXpqN01aT0lfaXIxdVdwS0JuNkF0RkdQc1dx?oc=5"
+  },
+  {
+   "key": "bf1a39d92133ddbf98816c6016d8f2b5e5b301bd",
+   "score": null,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Floyd Mayweather trolls Jake Paul over $1 million bet against him: ‘The IRS is breathing down my neck’",
+   "title_key": "83549e771850040ca6ee778b492e7c3790a870ad",
+   "title_norm": "floyd mayweather trolls jake paul over million bet against him irs breathing down my neck",
+   "ts": "2026-12-23T00:51:55+00:00",
+   "url": "https://mmafighting.com/boxing/527653/floyd-mayweather-trolls-jake-paul-over-1-million-bet-against-him-the-irs-is-breathing-down-my-neck"
+  },
+  {
+   "key": "c503cd69d95c9812357c79e2bd086f429f7896a2",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Dricus du Plessis’ coach confirms March return as he lays out ideal three-fight plan for 2027",
+   "title_key": "78793087348bfdd0baed7c97722a8ce8ef2fde40",
+   "title_norm": "dricus du plessis coach confirms march return lays out ideal three fight plan 2027",
+   "ts": "2026-12-23T00:51:55+00:00",
+   "url": "https://bloodyelbow.com/2026/12/22/dricus-du-plessis-coach-confirms-march-return-as-he-lays-out-ideal-2027-plan-for-ex-ufc-champion"
+  },
+  {
+   "key": "a17be9cf336ce042941fec982bfac2aaee19283e",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Heavyweight finishers booked for ONE Fight Night 51 main event",
+   "title_key": "59410f299e48d6ed559d7ed9e71c4a3745127546",
+   "title_norm": "heavyweight finishers booked one fight night 51 main event",
+   "ts": "2026-12-23T00:52:18+00:00",
+   "url": "https://mmafighting.com/one/527568/heavyweight-finishers-booked-for-one-fight-night-51-main-event"
+  },
+  {
+   "key": "2c8ba746188d85e997d6b877cce7c98b918f2d12",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Tommy McMillen takes on Tony Ferguson at RAF 17",
+   "title_key": "e940ca80cd16c388c0ebe2b62e85137ea15bbf88",
+   "title_norm": "tommy mcmillen takes tony ferguson raf 17",
+   "ts": "2026-12-23T00:52:38+00:00",
+   "url": "https://mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17"
+  },
+  {
+   "key": "c0cd1566c8a170661eaa50383591b7cbaf5ded73",
+   "score": 4,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Matt Brown disagrees with Dana White on Conor McGregor’s future based on 1 key factor",
+   "title_key": "0dbaf40c4b8b6d152bc3a189892be60b66776f81",
+   "title_norm": "matt brown disagrees dana white conor mcgregor future based key factor",
+   "ts": "2026-12-23T00:52:45+00:00",
+   "url": "https://mmafighting.com/ufc/527489/matt-brown-disagrees-with-dana-white-on-conor-mcgregors-future-based-on-1-key-factor"
+  },
+  {
+   "key": "095c39a5f6fac7f35f98c4c2219d3f60afde91c4",
+   "score": 7,
+   "sent": true,
+   "source": "MMA Fighting",
+   "title": "Morning Report &#124; Paddy Pimblett: ‘No one knew who the f*ck’ Ilia Topuria was before feud",
+   "title_key": "6be37021fed69f9e4337f6367985e16dd85f7ff9",
+   "title_norm": "morning report 124 paddy pimblett no one knew who ck ilia topuria before feud",
+   "ts": "2026-12-23T00:53:35+00:00",
+   "url": "https://mmafighting.com/ufc/527378/morning-report-paddy-pimblett-no-one-knew-who-the-fck-ilia-topuria-was-before-feud"
+  },
+  {
+   "key": "50dba5fc5cfda5cc5455d9887aa89649618d6785",
+   "score": 4,
+   "sent": false,
+   "source": "ESPN MMA",
+   "title": "Justin Gaethje, Kayla Harrison headline ESPN's 2026 MMA Awards",
+   "title_key": "5150e46d31ee8ed37ba957efeec6e475591da48f",
+   "title_norm": "justin gaethje kayla harrison headline espn 2026 mma awards",
+   "ts": "2026-12-23T00:53:44+00:00",
+   "url": "https://espn.com/mma/story/_/id/50842758/2026-mma-awards-justin-gaethje-kayla-harrison"
   }
  ],
  "stats": {
   "descartados": 4,
   "enviados": 1,
   "llamadas_llm": 5,
-  "prefiltrados": 16,
-  "recogidos": 157,
-  "unicos": 109
+  "prefiltrados": 2,
+  "recogidos": 52,
+  "unicos": 42
  },
  "telegram_offset": 958387804,
  "version": 1
