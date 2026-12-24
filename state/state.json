@@ -5632,15 +5632,58 @@
    "title_norm": "ufc analyst has intriguing conor mcgregor opponent that least needs be discussed",
    "ts": "2026-12-24T14:25:03+00:00",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR2pLMG9UczRHZDNCU1JCZkt2VTdFRXA0YjJ0RXJqYVppWXpsQVVwdlAxVjhSM3plc0VBWElQUnVIZHFBb1B2aUIxMmlvQVBPRjJDd2FCNGdJeHdHWHVNN29JX29McU1fMmM3VkUwOHNIU0tBcnAzWm5Rb2FlUk1zeFUteHVwMVdVcWpVNHR6RGxrNmtqbjRmQjZZd01ibGJkazJnOUFfLWNrTmhORTlCd3RuWDBIZkVTd0Fxbk00TjA5YnFxTmc3aEV2angyMUx0ekljSkktRHNlSVNkaHVPZGh0akVaU1pzZ0d0NHVnMWY4cHBIcDFsMg?oc=5"
+  },
+  {
+   "key": "fb7c0d38a25e51f52133b019b2478a105228b389",
+   "score": 2,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Between the Links’ 5th annual Promotional Festivus: Grading the best and worst from UFC, RAF, more",
+   "title_key": "41db4120ccba09af81215e924c987ad241b5038c",
+   "title_norm": "between links 5th annual promotional festivus grading best worst ufc raf more",
+   "ts": "2026-12-24T20:19:36+00:00",
+   "url": "https://mmafighting.com/ufc/527837/between-the-links-5th-annual-promotional-festivus-grading-the-best-and-worst-from-ufc-raf-more"
+  },
+  {
+   "key": "1bcf4d6ff5de840b0bb5d70e2a82237624fe3cc4",
+   "score": 3,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Boxer fights through huge hematoma on Jake Paul’s undercard",
+   "title_key": "46d8c4a793d9ed798caf03334f0cca9b411223d5",
+   "title_norm": "boxer fights through huge hematoma jake paul undercard",
+   "ts": "2026-12-24T20:19:50+00:00",
+   "url": "https://bloodyelbow.com/2026/12/24/boxer-fights-through-huge-hematoma-on-jake-pauls-undercard"
+  },
+  {
+   "key": "a3862052bbe48492b386507802b24f6e95111518",
+   "score": 3,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Who are the top 3 brightest UFC prospects to keep an eye on in 2027? Including 24-year-old bantamweight",
+   "title_key": "879bc0dc54d4e7e5626a7f0251ef0e4056c5c820",
+   "title_norm": "who are top brightest ufc prospects keep eye 2027 including 24 year old bantamweight",
+   "ts": "2026-12-24T20:19:59+00:00",
+   "url": "https://bloodyelbow.com/2026/12/24/who-are-the-top-3-brightest-ufc-prospects-to-keep-an-eye-on-in-2027-including-24-year-old-bantamweight"
+  },
+  {
+   "key": "a4aec2565d96f1e279bfe58e70a2b492a8c7cf9c",
+   "score": 4,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
+   "title_key": "ee7c2a153052107d25d8bbb1de8920a4000fc2f0",
+   "title_norm": "joe rogan calls paddy pimblett fight ufc title next suggests justin gaethje retirement",
+   "ts": "2026-12-24T20:20:30+00:00",
+   "url": "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement"
   }
  ],
  "stats": {
-  "descartados": 3,
-  "enviados": 2,
-  "llamadas_llm": 5,
-  "prefiltrados": 8,
-  "recogidos": 143,
-  "unicos": 77
+  "descartados": 4,
+  "enviados": 0,
+  "llamadas_llm": 4,
+  "recogidos": 37,
+  "unicos": 24
  },
  "telegram_offset": 958387804,
  "version": 1
