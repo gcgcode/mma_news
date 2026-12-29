@@ -6512,15 +6512,69 @@
    "title_norm": "rafael fiziev vs esteban ribovics set headline ufc fight night 300",
    "ts": "2026-12-29T03:03:14+00:00",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZlN5eUJjVjFvTU9TRFhZT2xPT1d1c0RKQTVMZUxLQXFwQ0ZGTUFqY3B5alM3WW1UODBoNk9FUUtyNEN3YzBFTnhaVjZGbDdURV9YNnY1YmpmNVgzYmk3enNuWmdkMnpsVDlzaTBfcmJiSFZHMmlLUlVoWFJxeFdWX1k4SGJZU2UyTS1acWRmRWluNzJoTDcyOG03WnM5MkROQjM3M3hSSHVqN3NiaWRuekZKRWhZT3ZnbGZUZHdJb1JjemZqWjA1dzVZMF9oNnJxS09mT3Rjc3UwMjZXTHFZ?oc=5"
+  },
+  {
+   "key": "b2f2a02666a2848cf9beb4c8026399ee8e58f01a",
+   "score": 8,
+   "sent": true,
+   "source": "MMA Fighting",
+   "title": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts",
+   "title_key": "78c5136a76fb3d6e9fb7e4e41f7998d918f5fb3b",
+   "title_norm": "shara bullet rocks giga chikadze hype press conference brawl erupts",
+   "ts": "2026-12-29T11:18:18+00:00",
+   "url": "https://mmafighting.com/ufc/528462/shara-bullet-rocks-giga-chikadze-at-hype-press-conference-brawl-erupts"
+  },
+  {
+   "key": "c816dc54746a94d5a29c3f60352ceff74014c843",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Navajo Stirling calls out Paulo Costa for a ‘hiding’; Costa accepts if Stirling gets ‘permission’",
+   "title_key": "8ed07337df378f8805b462b4ecc48424e0fe16bf",
+   "title_norm": "navajo stirling calls out paulo costa hiding costa accepts if stirling gets permission",
+   "ts": "2026-12-29T11:18:25+00:00",
+   "url": "https://mmafighting.com/ufc/528449/navajo-stirling-calls-out-paulo-costa-for-a-hiding-costa-accepts-if-stirling-gets-permission"
+  },
+  {
+   "key": "c5f5363950b57f4ee2319b4ff52e19d3f2538241",
+   "score": 3,
+   "sent": false,
+   "source": "MMA Fighting",
+   "title": "Jake Paul undecided on fighting future after 2nd straight brutal knockout loss",
+   "title_key": "713a27df6a1d4c3b15690463c95669fbb7e637f3",
+   "title_norm": "jake paul undecided fighting future after 2nd straight brutal knockout loss",
+   "ts": "2026-12-29T11:18:39+00:00",
+   "url": "https://mmafighting.com/boxing/528450/jake-paul-undecided-on-fighting-future-after-2nd-straight-brutal-knockout-loss"
+  },
+  {
+   "key": "e8ff8a09f36e7d8b425a85219f6de375c1981630",
+   "score": 5,
+   "sent": false,
+   "source": "ESPN MMA",
+   "title": "MMA pound-for-pound rankings: Alex Pereira rises after KO victory",
+   "title_key": "16a8f4f4fd5290e0b0f2ab90eca499f66889e5da",
+   "title_norm": "mma pound pound rankings alex pereira rises after ko victory",
+   "ts": "2026-12-29T11:18:44+00:00",
+   "url": "https://espn.com/mma/story/_/id/24067525/mma-pound-rankings-ko-win-alex-pereira"
+  },
+  {
+   "key": "c5dd7b7f9d211340b289151013a1e44982878f2b",
+   "score": 9,
+   "sent": true,
+   "source": "ESPN MMA",
+   "title": "Heavyweight champ Gane, in UFC first, to face Velasquez in RAF",
+   "title_key": "56078303fb272ca123877070fa4c1e3f785656ec",
+   "title_norm": "heavyweight champ gane ufc first face velasquez raf",
+   "ts": "2026-12-29T11:18:53+00:00",
+   "url": "https://espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf"
   }
  ],
  "stats": {
-  "descartados": 2,
+  "descartados": 3,
   "enviados": 2,
-  "llamadas_llm": 4,
-  "prefiltrados": 15,
-  "recogidos": 139,
-  "unicos": 77
+  "llamadas_llm": 5,
+  "recogidos": 52,
+  "unicos": 32
  },
  "telegram_offset": 958387804,
  "version": 1
