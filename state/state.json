@@ -2,116 +2,6 @@
  "manual_queue": [],
  "seen": [
   {
-   "key": "3776179d67b14d3a903243acd8e1ddacb56b21e5",
-   "score": null,
-   "sent": false,
-   "source": "Marca — UFC/MMA",
-   "title": "Frío polar o verano en pleno diciembre: así se elige el invierno perfecto",
-   "title_key": "6951f2c60d9731b52078cabe5ba5ea08e63aedc8",
-   "title_norm": "frio polar verano pleno diciembre asi elige invierno perfecto",
-   "ts": "2026-12-19T01:52:24+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HeFEtUUt4Qkx2cjFvckc3N2JwWmJfMFNhM0RYU3AyRjNiUzNpbm53Tld5RDB0RnBXR0l2S3JpZVd1b3RrUUItTlZfOERGVnFfMlBkRVUyeXVFMEJvU1FiS0pONXlLRnM?oc=5"
-  },
-  {
-   "key": "96e92a972ef303308dd56a052ccca6f4b19e4661",
-   "score": null,
-   "sent": false,
-   "source": "Marca — UFC/MMA",
-   "title": "Hornets - Thunder en directo | Última hora de NBA en vivo hoy",
-   "title_key": "9a6794f2d31869d49bc8c340ecf498cd0b58a499",
-   "title_norm": "hornets thunder directo ultima hora nba vivo hoy",
-   "ts": "2026-12-19T01:52:24+00:00",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWEdubTJTWVkwTFJ3VV9DcVBnUWM5UHNZTXhzZWxRZWVGRG9YVVoxSUJmUzcydGhoUWtTUHBpaW1MQ1pocm4yR1Q1Wi1ET1ZRakxsUThpMkJaalczWTU5V1MxQ0F1N3k3aUdZMzM3OTktT3R1Rlg1NEVWb2cwR0hGYmpBMWVhN25zdHNwTEJVUnRWM184OFZ5eUtHeXZfeVkyOGZxV3hn0gGmAUFVX3lxTFBrUGNONTZra3dWZEZIUFlwWDc5R0lxZEhDRlBFUlFTWTB0Y0FJQkFlSGp2eGh2MUtqd1lsd0d1Nmg0OVBpTjkwcm16YXFxUnRuVUo0YWc0SE9nMVptN3ZqcXI4R290ZE5XM0FsNklRSjRUM1RpZXVyWW5kYTEwQlJobEo3allmWGNBQ1NyM0pNTzByMHVRYW1acHFfSDdlZ2xseVRLc1E?oc=5"
-  },
-  {
-   "key": "8947308e095b2924ed668feeeebaa88b7bd864d8",
-   "score": null,
-   "sent": false,
-   "source": "Bloody Elbow",
-   "title": "Floyd Mayweather bets $1million on Jake Paul to lose boxing comeback after broken jaw",
-   "title_key": "fc98b66261f0619081edeee56add6486290e5fe5",
-   "title_norm": "floyd mayweather bets 1million jake paul lose boxing comeback after broken jaw",
-   "ts": "2026-12-19T01:52:24+00:00",
-   "url": "https://bloodyelbow.com/2026/12/18/floyd-mayweather-bets-1million-on-jake-paul-to-lose-boxing-comeback-after-broken-jaw"
-  },
-  {
-   "key": "9865276f15afc5cd4888488d74e8302683dbc41a",
-   "score": null,
-   "sent": false,
-   "source": "Yahoo Sports MMA",
-   "title": "The Rock spills the secret about WWE wrestlers bleeding",
-   "title_key": "5cd65af03399d7a68a09083d3df8fbe7503026f6",
-   "title_norm": "rock spills secret about wwe wrestlers bleeding",
-   "ts": "2026-12-19T01:52:24+00:00",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWRxM3VWOExkZ1ZndnMzNk5lRWxLOEtTRnJqa3NZNUxIMy0tWDBoYjlhaHlSbE0zOHZVclF0YmlDbV8zbWFZNDVjRWdRckdKWjlSb0hqd0w1aHo5WnZNSTZodWN0ZHNZRE03MW43Y1h4ZHR0QnhMTUMzaEppVW5rZ0h1SVRPcjNyWFl4WnEzYk9DRHZ0VGc?oc=5"
-  },
-  {
-   "key": "e53a186ee73c4b276e105f8e0aa541dcb4cb8383",
-   "score": null,
-   "sent": false,
-   "source": "Google News — MMA en español",
-   "title": "Arman Tsarukyan adelanta a Topuria y confirma que su próxima pelea será por el cinturón: «Es un sueño para mí»",
-   "title_key": "177f3e4ab31af766b7e220ca3a18c25f1ec92050",
-   "title_norm": "arman tsarukyan adelanta topuria confirma proxima pelea sera cinturon sueno mi",
-   "ts": "2026-12-19T01:52:24+00:00",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWZDUkgtcy1Sd2dkNnRCNE1CMExyRzNVY3Y0N1d0RTlsUW03cEFBS2RKR1YwNlpoU0lBRWg3MDVXc3JCOWRzcVBFVF9JVTdSTHIzT3VDM0NzS3c5V2QyM3JBS18xc3RWR2pxTnZMNEtta1lrSFdIRGM3REtYRWNEdTM1ZTNJc1l5eGdmYjVhalpuSzQ1b2J4b2lsTzViRlY2aVpxMDVMbmpMbUI1OW5F0gG0AUFVX3lxTE00WXRMb1BUQ2tDSG1wTElobmFSMDd2eUdKTWlRNVdpNmplNEdkU0RDR2ZXZlhrb25kbjBjNnN3R0ViZ1c1d21tSVVZUW8yR0MtMnZOMnZmbWxlZGRzaERxaFNsR3hheFpibHRnVFNad01neE02QlVqdjNBSG1jNk9Ub3hwc1BTbUR4Qk9tWEZORHFVY1pld19OX3ZaRFBKX3pNcGY4emVQZVo4R3Qzb3RMYjF0cQ?oc=5"
-  },
-  {
-   "key": "b2bcd9e69bde5bc4c7bca5dff457d9112b22c43c",
-   "score": 2,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "'This fight is for my mother': Devin Haney dealing with emotions ahead of title unifier",
-   "title_key": "ec59c3a0d412931a9871fb9f43b2611513dfdd27",
-   "title_norm": "this fight my mother devin haney dealing emotions ahead title unifier",
-   "ts": "2026-12-19T01:52:25+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN1hvMks2clRPazhRdi1yVXFENjQ2blVpVHVHci0ybEJROWVRNjVVcjBTTXVRU1VHVU1ockZGaDM5RUs2bTM0SUlSRzVSMC0wR21LNTQ5SVhZYUlSX0lFR1BDTWcwd0ppM2VEdHFQYkMyd1paNmNYNzBPWVpldGMxVVBZWWJYX0lRQUo3aHpjUmZsa0NtTklac0R1QV9VU3M1T0RnTmptbUVZNmlidVZQRU1Zc1VQbkw4aG5Zbkd1VzZXdFotZUhtb0MxUHB2RWRTMUM4eDlpM2g?oc=5"
-  },
-  {
-   "key": "287e79310c48affe138c7c7a90755345121c8d94",
-   "score": 8,
-   "sent": true,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "Jon Jones says MMA retirement may stick after losing 'superpower'",
-   "title_key": "35fc2b7b533fa259683461fcba18d40cd570caec",
-   "title_norm": "jon jones says mma retirement may stick after losing superpower",
-   "ts": "2026-12-19T01:53:33+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSlNUemRzS19NYjlKbmNPeEUxUFY2aWdFbzBDbDdPSDM2NlRVd01rNUk0V19iOVY0eklyQXdQaWY1bUlseGwwNEpVSDh2WVpoalZzRFU0NURUUmw5dW1fWmdJaEljcTlIbDlJbGw0Y0ZUMlZDc2lqWjhodVg2ekI2dmgwWmVpMHNyR3BWWjZrODZLN0NCbEdCc1p6VVpNSlhUSkVQQjN2a1ZuZEd1QUdRZFpkdS1idWZzY29DMHBWNHlCMHdZX2xuejNnUFNVWWl4aDhMSDZUV0NESG5w?oc=5"
-  },
-  {
-   "key": "015ee32f1c703ffbf25e7c8a76e24184c0add6c3",
-   "score": 4,
-   "sent": false,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "PFL Lyon weigh-in results: Lapilus, McKee set for promotion’s swan song",
-   "title_key": "d350321cd2d790aafb0827787691846125f919d3",
-   "title_norm": "pfl lyon weigh results lapilus mckee set promotion swan song",
-   "ts": "2026-12-19T01:54:40+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWDVKbFlGWjF1TVNnWlpMdktXM1pvZmwzWjJ2R1dzMFZDM0FPaXotTG1nc3hla0dYLWd4QVhfOENoQ2NkU0tnVjd4Mnh6WV9FaC1KOXRKVEhyUkNSOVhfRTFiUHJmR01yOVFOaUFqWFZqdEVVc0MtRWtpLTNRTEw0UWxXMnBENGhqeG9Td2x0Y2xjSjgxb2QtbTRmUHBId0hORDR5QzN6UFhsVmRYa1kyRXl0UV9XM29mUVNNV1FORjhuUmtoVGpra2RzSTVoUm9DWmtGZGhsbE14WTYxUThDQUcxSWZuZXM5aXZ6dQ?oc=5"
-  },
-  {
-   "key": "c2cefd8faa23331963755abe621491899ca93d26",
-   "score": 5,
-   "sent": false,
-   "source": "MMA Fighting",
-   "title": "Jon Jones reveals how he lost ‘beautiful gift of being a really awesome fighter’",
-   "title_key": "c40d389446f482c292f151a53e71b8d30b9ccd9d",
-   "title_norm": "jon jones reveals how lost beautiful gift being really awesome fighter",
-   "ts": "2026-12-19T01:55:54+00:00",
-   "url": "https://mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off"
-  },
-  {
-   "key": "3965a27288d347ca9d30b2706fee04fd9339ab3a",
-   "score": 7,
-   "sent": true,
-   "source": "MMA Junkie (vía Google News)",
-   "title": "Merab Dvalishvili on Usman Nurmagomedov potentially signing to UFC: 'He's not a man'",
-   "title_key": "6c69d7e06fb64a5b04aea1c3c833578118e5a7ae",
-   "title_norm": "merab dvalishvili usman nurmagomedov potentially signing ufc not man",
-   "ts": "2026-12-19T01:55:56+00:00",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdUhIVUU5VUoxaUtkbnAwbFNSQVk0Qk9UaHFyS2ZZM21fUGhMM3Y0a3lhLW0yanM1dHdNRzF4QWpPNWZnZ2J5eDByVG9qUDlJSmZNS2J6eEQ4Tlp4cFpOUHBlLVB1YTU1MklzZkR0RDJiZ29oS2wyM19HdFdiOG10NmdhaU95S3FXSmtkb1lMeXFmNGRfak9XeFBKWGpLMFZOSHpBMXRvYkdxMDVBSmpjLVdGMEsyMjc5ckxwMGpRRm04TThOdWx3NEx5eUI4NW1tM012a0xwV29Gb3NSNUxPWWdkNXpjeHM?oc=5"
-  },
-  {
    "key": "b10a0c8dc9f70b1f052b785e2dd7a5b093abe4ec",
    "score": null,
    "sent": false,
@@ -6501,15 +6391,158 @@
    "title_norm": "arman tsarukyan says usman nurmagomedov still long way fighting him nurmagomedov responds",
    "ts": "2027-01-02T00:28:31+00:00",
    "url": "https://mmafighting.com/ufc/528623/arman-tsarukyan-says-usman-nurmagomedov-is-still-a-long-way-from-fighting-him-nurmagomedov-responds"
+  },
+  {
+   "key": "945d2f155818267b275c0b1d0c1165d16568501c",
+   "score": null,
+   "sent": false,
+   "source": "ESPN Argentina MMA",
+   "title": "- ESPN Argentina",
+   "title_key": "b9fdce0780f119e3ebefff929ffd50b1b3328b10",
+   "title_norm": "espn argentina",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRF9TSHR4UUl6cHpqN21VbDJ4RmlYME04dFZVeTVXbXFJU3hoZ3RVcUhYWE9nMnNwZER4ZDVkbHBFY3VLSEtNbU9ySkU1dDFwZjFnQ05hajY4NU9DcWQ0MUxCQXJULXg2MFoyWW5JQlRBVnNRX1JNbXBRaGI3cTl5V1ZyY20zNUIzYWtpUnA3UzdaZ011N1laVndib2t5d25rUmVjaTZRb0RodXhPTnFOSmV4UUhmOUE3X3ZKVXdxNGZnSGhEc0ZvYzZHYTIyZXJmVjk3Qw?oc=5"
+  },
+  {
+   "key": "064422023045481b775b73f008f2abafeb1f7c43",
+   "score": null,
+   "sent": false,
+   "source": "Marca — UFC/MMA",
+   "title": "Kroos deja la Icon League: nueva propiedad y cambio de formato para 2027",
+   "title_key": "ebf1bc3fd48e17a48be31d940391f6669e354a65",
+   "title_norm": "kroos deja icon league nueva propiedad cambio formato 2027",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUhPUUdkWlk5V3dxV3ptMWdkRVRJQ2FJVFB4YkJMMFkwZnl4UEoxN29XdjVUeVRlSU93dHhOWjhvbGlQbkdqRVhBOXB4cGdwam42OFFsaTlJWGhON2lMWUFKMkdRX296YkJsTHR2Nl9LajhqVlJQemFlOFlKMmVKcTd3NV9vd29TSHFmTGw2cE1jbXg1bjl2ZWtLb2gwMEFDUXpXMDZR0gGmAUFVX3lxTE9rc0NCNWItMzY4LU40Y2xFVDB5S19KSDdDSHo5SGl5T0lPc0NPTUFUdUtPYlFhRS1rWm1jQjk0OENiZ1RrMG1tUVY0dEtGSWl2N1J2cnc3T25lb0E1VEtDaVFSbEJ1Y29UZ3MtLU1ndEhVWGM4U2xITGFCRXdwMWloV1JNMnhjSWY2NjJkbFM5NGdDNXlWdE5uZG5HT25DQXpQTHZXeFE?oc=5"
+  },
+  {
+   "key": "3efde67b6efc359827660af8ec7e237c382a239e",
+   "score": null,
+   "sent": false,
+   "source": "ESPN Argentina MMA",
+   "title": "- ESPN Argentina",
+   "title_key": "b9fdce0780f119e3ebefff929ffd50b1b3328b10",
+   "title_norm": "espn argentina",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1dVaDJ1MXNiYXo3dEt3cjJVTklyeUdGTkNzd2x2UzcxMy1NNy1HXzFNWmdUR0F4Z01SSERmQWFYUjZTRHcxY3NJR0VoWE5GbGxWWlJ1OTZlZWdxNlNEMm95V2pTLVROOFBGdVp5d1l4Nkc3amxTR2VDVlNYVzZuYnN0NURRN3pWc1ltM18tekZQWjVSa0o5X3UyMU8wY3puMXRGcDJxZjJuckU?oc=5"
+  },
+  {
+   "key": "cfca6dc1f09c3aa456516b092f8546be40421461",
+   "score": null,
+   "sent": false,
+   "source": "TUDN MMA",
+   "title": "Ruiz advierte a Joshua en la última conferencia: \"No pienso dejar estos cinturones\"",
+   "title_key": "c421a12abdd38d156605afdc6756b335cb6cd1a3",
+   "title_norm": "ruiz advierte joshua ultima conferencia no pienso dejar estos cinturones",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDQ3NHNFZFQxbjFHaXpTVWFSR2NwTFlDM01wbF80Um52N1E5bU5jQlBoWXpkbnYzcllBb1NIZFVOZUhidXVDT3hYZnhqTVBGbUhsb1gxMWlmdmduaTVwUDRBSkEwZ0g1VHl5NENoQ1NwdDloRkt5OWVVVTV5UElQOUV3T3ptVUxIVXU4UUtSVHpxY2lEQjJkd0JtUjc2UDdGOXNCSVFMc3ZZdlQ4elVET0F2N3NmZTQyOFVV?oc=5"
+  },
+  {
+   "key": "e01960d1d96ce7f006151f94b0875f86505dd7b7",
+   "score": null,
+   "sent": false,
+   "source": "ESPN Argentina MMA",
+   "title": "- ESPN Argentina",
+   "title_key": "b9fdce0780f119e3ebefff929ffd50b1b3328b10",
+   "title_norm": "espn argentina",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUhXdl90c2RFX04ta19XX1QyUFFEU3BwZ2FOR3pFcFh2ck5SUUNsTHRMS0JfSG1hQUdMbHNDS3BraWQ5NlhGUnIzQ1NxV1hXUGw2RlZPVmd6aEN4ZVJqMkpRYmVQdm5EbnhNR1hGdFFTSlZNYlU1QjhQdVQ5TVpVYVVwUlpYMlY4RVFLX0ctTWlPYWhNTGpRUHlGTlhuMEJMM2xoa2RBOFBLdVpsODZ5WmtR?oc=5"
+  },
+  {
+   "key": "f23658bb36f11d941e0e979b3c05527c6b12f328",
+   "score": null,
+   "sent": false,
+   "source": "Marca — UFC/MMA",
+   "title": "Raptors - Clippers en directo | Última hora de NBA en vivo hoy",
+   "title_key": "f14acfb91a26b4ff2c02319954a810e764653faa",
+   "title_norm": "raptors clippers directo ultima hora nba vivo hoy",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUlyb19fTWJqRXRTeXJHeDNGR0FBOTFTXzdPX3VaaE5ra21NUGlaV2dJMlFhUWlkcDNLeTRwRnpHQzBFSE5haEtzQTVYRXMtZF9JZUJ1SzdCOXlkVW9jM2hjRUctRDF2M1YyZGE5TFcxUjV3SXFPcV9PbmxhdzJrQUhxUHI1MzR3dGpGZVRraW1CM1dUOEVLMklGMDJTUllEV2VUX09MbDRZRkRmVHJiN3JtOVFGbWJvQW5hNUQtNW5raHhfYkxj0gGnAUFVX3lxTE0yWTRVNzBNMlVnWWsyT2ttZGwwYnlXRXRUUThkMDNmelBHNzlpeFhhOGtnLW8zcmpBdHpZcVNHZWRUZl9QU25Lc2JUYWdpU09WXy1BQ19CbXI1TGsxSFFfcFhJc0pIbGIwV2hPcklnbDNxMkNOa3RwcHBCMlpqQkFFaTl4MUVUcnEwbnJ4a2N1Wnplb01wWEhhU3otazhyaXU0cWpyMlNR?oc=5"
+  },
+  {
+   "key": "1f5ce565f548a9009dae697c4251d534c2425c9f",
+   "score": null,
+   "sent": false,
+   "source": "ESPN Argentina MMA",
+   "title": "- ESPN Argentina",
+   "title_key": "b9fdce0780f119e3ebefff929ffd50b1b3328b10",
+   "title_norm": "espn argentina",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUI4eEFTTnJPNUExaV83NGZzcURocVcyY19yRGV2b3R2NC02MXJValBCaXlZTXlvZm5kMER1b0EzaENnRFpVdFp6b3QwTVQyd1dJalJZanBSZUZNZWtGZWdEWDltMUctbGg2ZWt4LVM5STdUQ3ZXNl9FMTlyMG9GS29ZZmhvRk5wS1lhNXZseWRmSzBTbVhYX05HXzMyMHRxV1d6b2hZVk5rYVNCaVc5UW1EM3Y?oc=5"
+  },
+  {
+   "key": "f2b3f71979ddb392378180c70109a8e23479c5c1",
+   "score": null,
+   "sent": false,
+   "source": "Marca — UFC/MMA",
+   "title": "Bill Belichick por fin logra una victoria, mientras los North Carolina Tar Heels reciben buenas noticias sobre un jugador clave",
+   "title_key": "211dec9a6fccda42ca9a5a524d729bd6e1ec92ac",
+   "title_norm": "bill belichick fin logra victoria mientras north carolina tar heels reciben buenas noticias sobre jugador clave",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVllROUN4QkdkcmpUNWQ0Y0ZmVHJqMFFNS2NTaU9mUW4yS0hzS1h3NS1BNHZra01iZ0MtakpkemU2czNTY1FpVWFRTUdPam9SR0htdnFiNmZVQmV5bEFaajUwd0N5WXYyMTU1MFA2aEVPOVBneVBtNUpLOC1mTDFYeXNsTDVlalQ0LThhTXpyQ2F4cC1IZXZKUDdrUExiaVhPZWZ1azhBMGgyV0czWDNJR1h6N0c0MmZvcTNxbTMwSS01aW9xRHIyN2RPMFhmdzdKanZaUkJDZVdpdDFVOG92etIB5gFBVV95cUxNWXhtT1ZveHdORE81cWl4eERVM0FKaWNiTzdNNVZhTW9UTlFMZzktdlBiQmxfWjRGWVJmRG92Q1c4eld1X09fTzJvWDQ0c2U0ZlNXaGZoYnZTNjk2dGNVWmQwU1E0UlJTdFYwam1WRDI3QnRLX3RMV3BvdEZlZVFDRWw1MHpVaWZOay1OSURtcWNSaXBudS00RnJvLU1QYTB6Nk55WG9MMEdkWUItM0tleFBBdHRPVlZxVDVfSHpFd2hWTVEzckZtcHdlc2wzaElWUmw3a2hYUWo2RlM4aU14MnZnbTJZQQ?oc=5"
+  },
+  {
+   "key": "779006bab19bc1f358a69e540d8748ff82478cbf",
+   "score": null,
+   "sent": false,
+   "source": "ESPN Argentina MMA",
+   "title": "UFC 319 - ESPN",
+   "title_key": "000c8a124fa118246250bc10f1d98663109e8fd6",
+   "title_norm": "ufc 319 espn",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2ZsczgzQkRSeU8yRnFrWVhFeTJZZEtQYlJrSGdDSGxUTEx3N2IyWW03T09ibEtkRS1vckRSTzg4R3VNcWh1UVhLRWZSbDJXai1LOVl6UEVfQ2RLYXBxbUFnZEd1Z3BBX3A3N1ZkWUxJeGpOM2VWb3prSDNSVXg4WXhNRVhEeWRhM2JFdVd6clFwWlZlazczNlhUSGhWb2hXUzZoa1pBY2pSZnlMb05PNzdhNUI4MnZmX3Q2QnlpazJ2cEFnTi13?oc=5"
+  },
+  {
+   "key": "b04297a3f1ea2823a10662e1ee1f8b041b9582ed",
+   "score": null,
+   "sent": false,
+   "source": "Bloody Elbow",
+   "title": "Alexander Volkanovski’s coach speaks out for the first time as pair split after 16 years",
+   "title_key": "47b0e9517f5eb45f237f6b4629c57eda65883025",
+   "title_norm": "alexander volkanovski coach speaks out first time pair split after 16 years",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://bloodyelbow.com/2027/01/02/alexander-volkanovskis-coach-speaks-out-for-the-first-time-as-pair-split-after-16-years"
+  },
+  {
+   "key": "0bdbf69e77594296a033919dedf0dcf84402b689",
+   "score": null,
+   "sent": false,
+   "source": "Google News — MMA breaking (EN)",
+   "title": "Alex Gorgees",
+   "title_key": "88dc03649e786e7b17ccf627cda28d47ddbf27c2",
+   "title_norm": "alex gorgees",
+   "ts": "2027-01-02T07:02:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wT0M0QmYwMWlxM1EyTFljc3B2R3JTSDRVeVZocHFhS21pVnFkSUxUalNHbXR5TFgyWlRuN3ZLaXlGVERqbXRjZGFzMW4wV240eGc?oc=5"
+  },
+  {
+   "key": "9e0571172f7bd7ea8dcf1c4e33a78d3c0ef48c23",
+   "score": 3,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "Dominick Cruz: Eugene Bareman shouldn't have a say in Stirling and Ulberg fighting",
+   "title_key": "f9cd8e41973f60f6560a37320b9cdd75efd5bab0",
+   "title_norm": "dominick cruz eugene bareman shouldn have say stirling ulberg fighting",
+   "ts": "2027-01-02T07:03:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaUkwbHl6amJySFhBcEljU3F6Z3MxdlVBRGt2R0g4eHUzUElWTUVDRVFDalMzNVFZRlQ3c0FNeTRtSUdQcFVqTjJCeE5jbE5Iai1zMXQ2U21UQ3FKUG1adS01dVpiakx6ZE1kM3VtUURZVkFhX0hPckxxRU5qRWlPbzh2LUdYS3cxNVg4UzRKYTFkTzktODRncF9Gb1p1RjBxUHBMNE5lRm91eF9kX1MyQ0Fyck5YXzZ5SjllQ0k3UzR0X0E3UVpNQ1lRdkpablo5NHlBQlBlUnVFNnRQZ2wwdXRZTFRVTFViN09faEJfcUxPZ1hJX3JnQXdMR2w2UFU?oc=5"
+  },
+  {
+   "key": "0d3ec926e6b4f6b7887db0f877ef00d89667a214",
+   "score": 5,
+   "sent": false,
+   "source": "MMA Junkie (vía Google News)",
+   "title": "A.J. McKee wants to 'beat up' UFC contender Aljamain Sterling after MVP release",
+   "title_key": "919ed7edb3ebdeeab07fe64278fea070c66e29d4",
+   "title_norm": "mckee wants beat up ufc contender aljamain sterling after mvp release",
+   "ts": "2027-01-02T07:03:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQWZQYjU3ZmhOTkdjbmxaSWxyR3pULU1XX2c1T2NocllQWllnV0M2Q3lENlpzN3BWM1RoU3pmeTNGQUNZUDBrTE5CcThmaXJvUkZvN210aW43VS1XU1RQX0tNLWQ0Uzh0VEVVZm9ieEtydVJ1alRkX2R5eVZZTlVhdGo0b0ZkNnpEeWdqekR1bENfVDRMc2ZpWnpmZXUzZmZfaHdLSDEtNTI2MzFHbHdxRWlPQWFUdzhRUktmb25KNDVmWXlqNjU4bWJVaEZrbGZtZFE0RDF1TWFRNVhFRGlLUW1hdVp4WE1HcVVr?oc=5"
   }
  ],
  "stats": {
-  "descartados": 5,
+  "descartados": 2,
   "enviados": 0,
-  "llamadas_llm": 5,
-  "prefiltrados": 16,
-  "recogidos": 141,
-  "unicos": 90
+  "llamadas_llm": 2,
+  "prefiltrados": 11,
+  "recogidos": 139,
+  "unicos": 83
  },
  "telegram_offset": 958387804,
  "version": 1
